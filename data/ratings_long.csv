@@ -1,0 +1,2113 @@
+participant,image,position,concern,mental_state,pleasantness,arousal
+P01,1,21,7.0,Flow (Deep Engagement),9.0,2.0
+P01,2,2,7.0,Flow (Deep Engagement),9.0,1.0
+P01,3,35,7.0,Balanced/Normal,9.0,1.0
+P01,4,14,7.0,Balanced/Normal,9.0,1.0
+P01,5,38,7.0,Flow (Deep Engagement),5.0,1.0
+P01,6,45,7.0,Balanced/Normal,9.0,1.0
+P01,7,8,7.0,Flow (Deep Engagement),9.0,1.0
+P01,8,6,7.0,Flow (Deep Engagement),9.0,1.0
+P01,9,23,7.0,Balanced/Normal,9.0,1.0
+P01,10,7,7.0,Flow (Deep Engagement),9.0,1.0
+P01,11,33,7.0,Balanced/Normal,9.0,1.0
+P01,12,29,7.0,Balanced/Normal,9.0,1.0
+P01,13,44,7.0,Flow (Deep Engagement),9.0,1.0
+P01,14,13,7.0,Flow (Deep Engagement),9.0,1.0
+P01,15,11,7.0,Balanced/Normal,9.0,1.0
+P01,16,42,7.0,Flow (Deep Engagement),9.0,1.0
+P01,17,37,7.0,Balanced/Normal,9.0,1.0
+P01,18,17,7.0,Balanced/Normal,3.0,1.0
+P01,19,18,7.0,Flow (Deep Engagement),9.0,1.0
+P01,20,27,7.0,Balanced/Normal,9.0,1.0
+P01,21,36,7.0,Balanced/Normal,9.0,1.0
+P01,22,31,7.0,Flow (Deep Engagement),9.0,1.0
+P01,23,1,7.0,Balanced/Normal,9.0,1.0
+P01,24,28,7.0,Balanced/Normal,9.0,1.0
+P01,25,34,1.0,Apathy/Detachment,1.0,9.0
+P01,26,5,1.0,Heightened Arousal/Anxiety,1.0,8.0
+P01,27,9,2.0,Apathy/Detachment,3.0,5.0
+P01,28,4,1.0,Heightened Arousal/Anxiety,1.0,7.0
+P01,29,48,7.0,Balanced/Normal,9.0,1.0
+P01,30,16,2.0,Heightened Arousal/Anxiety,3.0,3.0
+P01,31,40,1.0,Heightened Arousal/Anxiety,1.0,9.0
+P01,32,12,1.0,Heightened Arousal/Anxiety,1.0,8.0
+P01,33,46,2.0,Heightened Arousal/Anxiety,3.0,4.0
+P01,34,39,2.0,Heightened Arousal/Anxiety,1.0,5.0
+P01,35,30,1.0,Heightened Arousal/Anxiety,1.0,9.0
+P01,36,43,4.0,Balanced/Normal,5.0,1.0
+P01,37,41,3.0,Flow (Deep Engagement),5.0,2.0
+P01,38,47,1.0,Heightened Arousal/Anxiety,1.0,7.0
+P01,39,26,1.0,Apathy/Detachment,1.0,3.0
+P01,40,3,3.0,Apathy/Detachment,4.0,4.0
+P01,41,22,1.0,Heightened Arousal/Anxiety,1.0,9.0
+P01,42,32,2.0,Apathy/Detachment,1.0,4.0
+P01,43,19,1.0,Heightened Arousal/Anxiety,1.0,5.0
+P01,44,20,1.0,Heightened Arousal/Anxiety,1.0,9.0
+P01,45,15,3.0,Apathy/Detachment,3.0,2.0
+P01,46,24,3.0,Apathy/Detachment,5.0,2.0
+P01,47,10,1.0,Heightened Arousal/Anxiety,1.0,8.0
+P01,48,25,3.0,Apathy/Detachment,3.0,3.0
+P02,1,21,4.0,Balanced/Normal,5.0,5.0
+P02,2,2,2.0,Flow (Deep Engagement),6.0,5.0
+P02,3,35,7.0,Balanced/Normal,6.0,5.0
+P02,4,14,7.0,Balanced/Normal,3.0,4.0
+P02,5,38,4.0,Balanced/Normal,4.0,4.0
+P02,6,45,7.0,Heightened Arousal/Anxiety,4.0,4.0
+P02,7,8,6.0,Balanced/Normal,6.0,6.0
+P02,8,6,6.0,Balanced/Normal,9.0,7.0
+P02,9,23,7.0,Balanced/Normal,5.0,6.0
+P02,10,7,7.0,Balanced/Normal,8.0,7.0
+P02,11,33,7.0,Balanced/Normal,6.0,5.0
+P02,12,29,6.0,Flow (Deep Engagement),2.0,2.0
+P02,13,44,7.0,Heightened Arousal/Anxiety,5.0,5.0
+P02,14,13,7.0,Balanced/Normal,8.0,7.0
+P02,15,11,6.0,Balanced/Normal,2.0,2.0
+P02,16,42,1.0,Heightened Arousal/Anxiety,4.0,4.0
+P02,17,37,3.0,Heightened Arousal/Anxiety,7.0,5.0
+P02,18,17,7.0,Flow (Deep Engagement),3.0,3.0
+P02,19,18,7.0,Balanced/Normal,7.0,6.0
+P02,20,27,7.0,Balanced/Normal,6.0,7.0
+P02,21,36,6.0,Balanced/Normal,7.0,6.0
+P02,22,31,7.0,Heightened Arousal/Anxiety,6.0,5.0
+P02,23,1,2.0,Flow (Deep Engagement),7.0,6.0
+P02,24,28,7.0,Balanced/Normal,7.0,8.0
+P02,25,34,1.0,Heightened Arousal/Anxiety,2.0,2.0
+P02,26,5,1.0,Apathy/Detachment,2.0,1.0
+P02,27,9,1.0,Apathy/Detachment,6.0,4.0
+P02,28,4,1.0,Heightened Arousal/Anxiety,5.0,5.0
+P02,29,48,4.0,Heightened Arousal/Anxiety,4.0,4.0
+P02,30,16,3.0,Heightened Arousal/Anxiety,2.0,2.0
+P02,31,40,2.0,Heightened Arousal/Anxiety,6.0,5.0
+P02,32,12,1.0,Heightened Arousal/Anxiety,2.0,2.0
+P02,33,46,3.0,Flow (Deep Engagement),4.0,5.0
+P02,34,39,1.0,Heightened Arousal/Anxiety,1.0,2.0
+P02,35,30,7.0,Heightened Arousal/Anxiety,2.0,2.0
+P02,36,43,3.0,Heightened Arousal/Anxiety,4.0,5.0
+P02,37,41,2.0,Heightened Arousal/Anxiety,6.0,5.0
+P02,38,47,1.0,Heightened Arousal/Anxiety,5.0,5.0
+P02,39,26,4.0,Balanced/Normal,5.0,4.0
+P02,40,3,5.0,Balanced/Normal,3.0,5.0
+P02,41,22,2.0,Heightened Arousal/Anxiety,5.0,5.0
+P02,42,32,1.0,Heightened Arousal/Anxiety,7.0,5.0
+P02,43,19,4.0,Flow (Deep Engagement),4.0,5.0
+P02,44,20,1.0,Heightened Arousal/Anxiety,6.0,6.0
+P02,45,15,2.0,Flow (Deep Engagement),2.0,1.0
+P02,46,24,6.0,Heightened Arousal/Anxiety,5.0,6.0
+P02,47,10,1.0,Balanced/Normal,2.0,8.0
+P02,48,25,7.0,Heightened Arousal/Anxiety,5.0,4.0
+P03,1,21,7.0,Balanced/Normal,8.0,4.0
+P03,2,2,7.0,Flow (Deep Engagement),9.0,8.0
+P03,3,35,7.0,Balanced/Normal,7.0,3.0
+P03,4,14,7.0,Balanced/Normal,9.0,4.0
+P03,5,38,3.0,Heightened Arousal/Anxiety,5.0,3.0
+P03,6,45,7.0,Balanced/Normal,7.0,2.0
+P03,7,8,7.0,Balanced/Normal,9.0,7.0
+P03,8,6,7.0,Flow (Deep Engagement),9.0,9.0
+P03,9,23,7.0,Balanced/Normal,7.0,4.0
+P03,10,7,7.0,Flow (Deep Engagement),7.0,5.0
+P03,11,33,7.0,Balanced/Normal,7.0,3.0
+P03,12,29,6.0,Balanced/Normal,5.0,2.0
+P03,13,44,7.0,Flow (Deep Engagement),7.0,2.0
+P03,14,13,7.0,Balanced/Normal,9.0,3.0
+P03,15,11,7.0,Balanced/Normal,7.0,2.0
+P03,16,42,7.0,Balanced/Normal,6.0,2.0
+P03,17,37,7.0,Balanced/Normal,7.0,3.0
+P03,18,17,7.0,Balanced/Normal,9.0,2.0
+P03,19,18,7.0,Balanced/Normal,9.0,4.0
+P03,20,27,6.0,Apathy/Detachment,7.0,2.0
+P03,21,36,7.0,Balanced/Normal,7.0,3.0
+P03,22,31,7.0,Balanced/Normal,7.0,3.0
+P03,23,1,7.0,Balanced/Normal,8.0,5.0
+P03,24,28,7.0,Balanced/Normal,7.0,3.0
+P03,25,34,1.0,Heightened Arousal/Anxiety,1.0,8.0
+P03,26,5,2.0,Apathy/Detachment,2.0,4.0
+P03,27,9,1.0,Heightened Arousal/Anxiety,1.0,7.0
+P03,28,4,1.0,Heightened Arousal/Anxiety,1.0,8.0
+P03,29,48,3.0,Apathy/Detachment,4.0,5.0
+P03,30,16,2.0,Heightened Arousal/Anxiety,3.0,6.0
+P03,31,40,2.0,Heightened Arousal/Anxiety,4.0,6.0
+P03,32,12,1.0,Heightened Arousal/Anxiety,1.0,8.0
+P03,33,46,1.0,Heightened Arousal/Anxiety,1.0,8.0
+P03,34,39,2.0,Heightened Arousal/Anxiety,1.0,8.0
+P03,35,30,2.0,Heightened Arousal/Anxiety,2.0,7.0
+P03,36,43,4.0,Balanced/Normal,5.0,2.0
+P03,37,41,3.0,Apathy/Detachment,3.0,4.0
+P03,38,47,1.0,Heightened Arousal/Anxiety,1.0,7.0
+P03,39,26,3.0,Apathy/Detachment,3.0,5.0
+P03,40,3,,Heightened Arousal/Anxiety,1.0,6.0
+P03,41,22,1.0,Heightened Arousal/Anxiety,1.0,7.0
+P03,42,32,2.0,Heightened Arousal/Anxiety,2.0,3.0
+P03,43,19,2.0,Heightened Arousal/Anxiety,4.0,5.0
+P03,44,20,1.0,Heightened Arousal/Anxiety,1.0,8.0
+P03,45,15,2.0,Heightened Arousal/Anxiety,3.0,6.0
+P03,46,24,3.0,Heightened Arousal/Anxiety,4.0,5.0
+P03,47,10,1.0,Heightened Arousal/Anxiety,1.0,8.0
+P03,48,25,2.0,Heightened Arousal/Anxiety,2.0,6.0
+P04,1,21,7.0,Balanced/Normal,7.0,3.0
+P04,2,2,7.0,Flow (Deep Engagement),9.0,8.0
+P04,3,35,7.0,Balanced/Normal,9.0,2.0
+P04,4,14,7.0,Balanced/Normal,8.0,5.0
+P04,5,38,6.0,Heightened Arousal/Anxiety,8.0,6.0
+P04,6,45,7.0,Balanced/Normal,6.0,1.0
+P04,7,8,7.0,Balanced/Normal,7.0,3.0
+P04,8,6,4.0,Heightened Arousal/Anxiety,7.0,5.0
+P04,9,23,7.0,Flow (Deep Engagement),8.0,9.0
+P04,10,7,7.0,Flow (Deep Engagement),8.0,3.0
+P04,11,33,7.0,Balanced/Normal,6.0,1.0
+P04,12,29,6.0,Flow (Deep Engagement),6.0,2.0
+P04,13,44,7.0,Balanced/Normal,7.0,2.0
+P04,14,13,7.0,Balanced/Normal,7.0,1.0
+P04,15,11,7.0,Balanced/Normal,9.0,9.0
+P04,16,42,7.0,Flow (Deep Engagement),7.0,4.0
+P04,17,37,7.0,Flow (Deep Engagement),9.0,8.0
+P04,18,17,7.0,Balanced/Normal,7.0,2.0
+P04,19,18,7.0,Balanced/Normal,8.0,5.0
+P04,20,27,7.0,Flow (Deep Engagement),9.0,5.0
+P04,21,36,7.0,Balanced/Normal,7.0,1.0
+P04,22,31,7.0,Flow (Deep Engagement),9.0,9.0
+P04,23,1,7.0,Flow (Deep Engagement),8.0,3.0
+P04,24,28,6.0,Balanced/Normal,8.0,1.0
+P04,25,34,1.0,Heightened Arousal/Anxiety,1.0,9.0
+P04,26,5,1.0,Heightened Arousal/Anxiety,2.0,7.0
+P04,27,9,1.0,Heightened Arousal/Anxiety,1.0,6.0
+P04,28,4,1.0,Heightened Arousal/Anxiety,1.0,8.0
+P04,29,48,1.0,Apathy/Detachment,1.0,8.0
+P04,30,16,1.0,Heightened Arousal/Anxiety,3.0,3.0
+P04,31,40,2.0,Heightened Arousal/Anxiety,5.0,1.0
+P04,32,12,1.0,Heightened Arousal/Anxiety,3.0,3.0
+P04,33,46,1.0,Heightened Arousal/Anxiety,2.0,4.0
+P04,34,39,2.0,Heightened Arousal/Anxiety,3.0,5.0
+P04,35,30,1.0,Heightened Arousal/Anxiety,2.0,4.0
+P04,36,43,2.0,Heightened Arousal/Anxiety,3.0,2.0
+P04,37,41,4.0,Balanced/Normal,5.0,1.0
+P04,38,47,1.0,Heightened Arousal/Anxiety,1.0,8.0
+P04,39,26,2.0,Heightened Arousal/Anxiety,3.0,2.0
+P04,40,3,,Heightened Arousal/Anxiety,1.0,8.0
+P04,41,22,1.0,Heightened Arousal/Anxiety,2.0,5.0
+P04,42,32,2.0,Heightened Arousal/Anxiety,3.0,5.0
+P04,43,19,2.0,Heightened Arousal/Anxiety,4.0,3.0
+P04,44,20,7.0,Heightened Arousal/Anxiety,1.0,8.0
+P04,45,15,3.0,Heightened Arousal/Anxiety,3.0,7.0
+P04,46,24,2.0,Heightened Arousal/Anxiety,5.0,2.0
+P04,47,10,1.0,Heightened Arousal/Anxiety,1.0,4.0
+P04,48,25,5.0,Heightened Arousal/Anxiety,3.0,2.0
+P05,1,21,2.0,Balanced/Normal,5.0,6.0
+P05,2,2,5.0,Balanced/Normal,5.0,5.0
+P05,3,35,4.0,Balanced/Normal,6.0,7.0
+P05,4,14,1.0,Heightened Arousal/Anxiety,6.0,7.0
+P05,5,38,4.0,Balanced/Normal,5.0,6.0
+P05,6,45,4.0,Balanced/Normal,5.0,4.0
+P05,7,8,3.0,Balanced/Normal,5.0,4.0
+P05,8,6,2.0,Balanced/Normal,4.0,5.0
+P05,9,23,2.0,Balanced/Normal,6.0,5.0
+P05,10,7,4.0,Balanced/Normal,5.0,7.0
+P05,11,33,2.0,Balanced/Normal,3.0,2.0
+P05,12,29,4.0,Heightened Arousal/Anxiety,4.0,5.0
+P05,13,44,4.0,Balanced/Normal,5.0,5.0
+P05,14,13,2.0,Heightened Arousal/Anxiety,6.0,6.0
+P05,15,11,3.0,Balanced/Normal,3.0,3.0
+P05,16,42,2.0,Heightened Arousal/Anxiety,7.0,7.0
+P05,17,37,4.0,Balanced/Normal,7.0,7.0
+P05,18,17,3.0,Balanced/Normal,6.0,6.0
+P05,19,18,2.0,Balanced/Normal,5.0,6.0
+P05,20,27,2.0,Balanced/Normal,7.0,7.0
+P05,21,36,4.0,Balanced/Normal,5.0,7.0
+P05,22,31,1.0,Heightened Arousal/Anxiety,6.0,6.0
+P05,23,1,4.0,Balanced/Normal,4.0,5.0
+P05,24,28,2.0,Balanced/Normal,6.0,6.0
+P05,25,34,1.0,Apathy/Detachment,2.0,1.0
+P05,26,5,1.0,Heightened Arousal/Anxiety,4.0,3.0
+P05,27,9,1.0,Apathy/Detachment,5.0,4.0
+P05,28,4,1.0,Heightened Arousal/Anxiety,5.0,5.0
+P05,29,48,1.0,Apathy/Detachment,1.0,1.0
+P05,30,16,1.0,Apathy/Detachment,2.0,1.0
+P05,31,40,4.0,Balanced/Normal,6.0,7.0
+P05,32,12,2.0,Balanced/Normal,5.0,5.0
+P05,33,46,1.0,Apathy/Detachment,2.0,2.0
+P05,34,39,1.0,Heightened Arousal/Anxiety,2.0,2.0
+P05,35,30,1.0,Heightened Arousal/Anxiety,2.0,2.0
+P05,36,43,1.0,Apathy/Detachment,1.0,1.0
+P05,37,41,2.0,Heightened Arousal/Anxiety,5.0,6.0
+P05,38,47,1.0,Apathy/Detachment,1.0,1.0
+P05,39,26,1.0,Flow (Deep Engagement),2.0,2.0
+P05,40,3,2.0,Balanced/Normal,5.0,4.0
+P05,41,22,1.0,Apathy/Detachment,2.0,2.0
+P05,42,32,1.0,Flow (Deep Engagement),2.0,2.0
+P05,43,19,1.0,Heightened Arousal/Anxiety,2.0,2.0
+P05,44,20,1.0,Apathy/Detachment,1.0,1.0
+P05,45,15,1.0,Apathy/Detachment,2.0,2.0
+P05,46,24,1.0,Apathy/Detachment,1.0,2.0
+P05,47,10,1.0,Apathy/Detachment,2.0,2.0
+P05,48,25,1.0,Apathy/Detachment,2.0,2.0
+P06,1,21,4.0,Balanced/Normal,7.0,3.0
+P06,2,2,6.0,Balanced/Normal,8.0,3.0
+P06,3,35,6.0,Balanced/Normal,6.0,4.0
+P06,4,14,7.0,Balanced/Normal,6.0,4.0
+P06,5,38,7.0,Balanced/Normal,7.0,4.0
+P06,6,45,7.0,Balanced/Normal,6.0,3.0
+P06,7,8,6.0,Balanced/Normal,6.0,4.0
+P06,8,6,6.0,Balanced/Normal,7.0,6.0
+P06,9,23,6.0,Balanced/Normal,7.0,3.0
+P06,10,7,7.0,Flow (Deep Engagement),6.0,5.0
+P06,11,33,7.0,Balanced/Normal,7.0,4.0
+P06,12,29,3.0,Balanced/Normal,5.0,3.0
+P06,13,44,7.0,Balanced/Normal,8.0,4.0
+P06,14,13,7.0,Balanced/Normal,8.0,4.0
+P06,15,11,7.0,Balanced/Normal,8.0,4.0
+P06,16,42,7.0,Balanced/Normal,7.0,3.0
+P06,17,37,5.0,Balanced/Normal,5.0,3.0
+P06,18,17,7.0,Balanced/Normal,7.0,5.0
+P06,19,18,4.0,Balanced/Normal,6.0,5.0
+P06,20,27,6.0,Balanced/Normal,5.0,5.0
+P06,21,36,6.0,Balanced/Normal,8.0,3.0
+P06,22,31,3.0,Heightened Arousal/Anxiety,5.0,4.0
+P06,23,1,5.0,Balanced/Normal,6.0,4.0
+P06,24,28,6.0,Balanced/Normal,7.0,3.0
+P06,25,34,1.0,Flow (Deep Engagement),1.0,6.0
+P06,26,5,1.0,Flow (Deep Engagement),1.0,8.0
+P06,27,9,1.0,Heightened Arousal/Anxiety,1.0,5.0
+P06,28,4,1.0,Heightened Arousal/Anxiety,1.0,8.0
+P06,29,48,2.0,Heightened Arousal/Anxiety,4.0,3.0
+P06,30,16,1.0,Heightened Arousal/Anxiety,7.0,7.0
+P06,31,40,1.0,Flow (Deep Engagement),1.0,6.0
+P06,32,12,1.0,Flow (Deep Engagement),1.0,7.0
+P06,33,46,1.0,Flow (Deep Engagement),1.0,5.0
+P06,34,39,1.0,Heightened Arousal/Anxiety,1.0,5.0
+P06,35,30,1.0,Heightened Arousal/Anxiety,1.0,6.0
+P06,36,43,3.0,Balanced/Normal,6.0,3.0
+P06,37,41,2.0,Heightened Arousal/Anxiety,4.0,3.0
+P06,38,47,1.0,Heightened Arousal/Anxiety,1.0,6.0
+P06,39,26,1.0,Flow (Deep Engagement),8.0,6.0
+P06,40,3,2.0,Heightened Arousal/Anxiety,5.0,5.0
+P06,41,22,1.0,Flow (Deep Engagement),1.0,6.0
+P06,42,32,2.0,Heightened Arousal/Anxiety,3.0,5.0
+P06,43,19,2.0,Heightened Arousal/Anxiety,7.0,4.0
+P06,44,20,1.0,Flow (Deep Engagement),1.0,7.0
+P06,45,15,2.0,Balanced/Normal,6.0,6.0
+P06,46,24,2.0,Heightened Arousal/Anxiety,3.0,6.0
+P06,47,10,1.0,Flow (Deep Engagement),1.0,6.0
+P06,48,25,2.0,Heightened Arousal/Anxiety,6.0,5.0
+P07,1,21,7.0,Flow (Deep Engagement),7.0,4.0
+P07,2,2,6.0,Heightened Arousal/Anxiety,7.0,5.0
+P07,3,35,7.0,Balanced/Normal,7.0,3.0
+P07,4,14,6.0,Flow (Deep Engagement),7.0,4.0
+P07,5,38,2.0,Heightened Arousal/Anxiety,3.0,7.0
+P07,6,45,4.0,Balanced/Normal,6.0,3.0
+P07,7,8,6.0,Balanced/Normal,6.0,3.0
+P07,8,6,6.0,Flow (Deep Engagement),7.0,4.0
+P07,9,23,5.0,Flow (Deep Engagement),5.0,5.0
+P07,10,7,6.0,Flow (Deep Engagement),7.0,6.0
+P07,11,33,6.0,Balanced/Normal,7.0,3.0
+P07,12,29,4.0,Flow (Deep Engagement),5.0,3.0
+P07,13,44,6.0,Balanced/Normal,5.0,3.0
+P07,14,13,6.0,Flow (Deep Engagement),7.0,5.0
+P07,15,11,6.0,Balanced/Normal,6.0,3.0
+P07,16,42,6.0,Flow (Deep Engagement),6.0,3.0
+P07,17,37,6.0,Balanced/Normal,6.0,3.0
+P07,18,17,7.0,Flow (Deep Engagement),9.0,2.0
+P07,19,18,4.0,Heightened Arousal/Anxiety,6.0,5.0
+P07,20,27,7.0,Heightened Arousal/Anxiety,7.0,3.0
+P07,21,36,6.0,Balanced/Normal,5.0,3.0
+P07,22,31,6.0,Flow (Deep Engagement),6.0,5.0
+P07,23,1,6.0,Balanced/Normal,5.0,3.0
+P07,24,28,6.0,Flow (Deep Engagement),6.0,2.0
+P07,25,34,1.0,Apathy/Detachment,2.0,7.0
+P07,26,5,1.0,Heightened Arousal/Anxiety,3.0,7.0
+P07,27,9,1.0,Apathy/Detachment,2.0,7.0
+P07,28,4,1.0,Heightened Arousal/Anxiety,2.0,7.0
+P07,29,48,2.0,Balanced/Normal,3.0,5.0
+P07,30,16,1.0,Heightened Arousal/Anxiety,2.0,7.0
+P07,31,40,3.0,Heightened Arousal/Anxiety,4.0,5.0
+P07,32,12,1.0,Heightened Arousal/Anxiety,3.0,6.0
+P07,33,46,1.0,Heightened Arousal/Anxiety,3.0,7.0
+P07,34,39,2.0,Heightened Arousal/Anxiety,3.0,6.0
+P07,35,30,5.0,Balanced/Normal,3.0,6.0
+P07,36,43,3.0,Apathy/Detachment,3.0,3.0
+P07,37,41,3.0,Flow (Deep Engagement),4.0,5.0
+P07,38,47,2.0,Balanced/Normal,4.0,5.0
+P07,39,26,2.0,Apathy/Detachment,3.0,4.0
+P07,40,3,2.0,Heightened Arousal/Anxiety,3.0,6.0
+P07,41,22,1.0,Heightened Arousal/Anxiety,1.0,7.0
+P07,42,32,2.0,Heightened Arousal/Anxiety,3.0,6.0
+P07,43,19,2.0,Heightened Arousal/Anxiety,4.0,5.0
+P07,44,20,1.0,Heightened Arousal/Anxiety,1.0,8.0
+P07,45,15,2.0,Heightened Arousal/Anxiety,3.0,7.0
+P07,46,24,3.0,Heightened Arousal/Anxiety,4.0,4.0
+P07,47,10,2.0,Apathy/Detachment,3.0,6.0
+P07,48,25,3.0,Heightened Arousal/Anxiety,4.0,3.0
+P08,1,21,6.0,Heightened Arousal/Anxiety,8.0,9.0
+P08,2,2,6.0,Apathy/Detachment,7.0,9.0
+P08,3,35,6.0,Apathy/Detachment,7.0,8.0
+P08,4,14,6.0,Heightened Arousal/Anxiety,8.0,8.0
+P08,5,38,6.0,Heightened Arousal/Anxiety,9.0,8.0
+P08,6,45,5.0,Apathy/Detachment,8.0,9.0
+P08,7,8,7.0,Apathy/Detachment,8.0,8.0
+P08,8,6,7.0,Apathy/Detachment,7.0,8.0
+P08,9,23,7.0,Apathy/Detachment,7.0,8.0
+P08,10,7,5.0,Apathy/Detachment,7.0,8.0
+P08,11,33,7.0,Apathy/Detachment,8.0,9.0
+P08,12,29,7.0,Apathy/Detachment,8.0,8.0
+P08,13,44,7.0,Apathy/Detachment,8.0,8.0
+P08,14,13,7.0,Apathy/Detachment,8.0,8.0
+P08,15,11,6.0,Apathy/Detachment,8.0,7.0
+P08,16,42,6.0,Apathy/Detachment,9.0,8.0
+P08,17,37,6.0,Heightened Arousal/Anxiety,8.0,9.0
+P08,18,17,6.0,Apathy/Detachment,8.0,8.0
+P08,19,18,7.0,Apathy/Detachment,8.0,9.0
+P08,20,27,6.0,Flow (Deep Engagement),9.0,8.0
+P08,21,36,7.0,Apathy/Detachment,8.0,7.0
+P08,22,31,6.0,Apathy/Detachment,7.0,8.0
+P08,23,1,6.0,Flow (Deep Engagement),7.0,4.0
+P08,24,28,5.0,Apathy/Detachment,8.0,9.0
+P08,25,34,5.0,Apathy/Detachment,8.0,8.0
+P08,26,5,5.0,Apathy/Detachment,9.0,6.0
+P08,27,9,6.0,Apathy/Detachment,8.0,8.0
+P08,28,4,6.0,Flow (Deep Engagement),7.0,9.0
+P08,29,48,6.0,Flow (Deep Engagement),8.0,8.0
+P08,30,16,7.0,Apathy/Detachment,8.0,7.0
+P08,31,40,6.0,Apathy/Detachment,6.0,9.0
+P08,32,12,6.0,Apathy/Detachment,7.0,6.0
+P08,33,46,7.0,Apathy/Detachment,8.0,8.0
+P08,34,39,5.0,Apathy/Detachment,9.0,8.0
+P08,35,30,6.0,Apathy/Detachment,8.0,8.0
+P08,36,43,5.0,Apathy/Detachment,8.0,8.0
+P08,37,41,6.0,Flow (Deep Engagement),8.0,9.0
+P08,38,47,5.0,Apathy/Detachment,9.0,8.0
+P08,39,26,6.0,Apathy/Detachment,7.0,8.0
+P08,40,3,6.0,Flow (Deep Engagement),8.0,6.0
+P08,41,22,5.0,Heightened Arousal/Anxiety,8.0,7.0
+P08,42,32,6.0,Apathy/Detachment,8.0,8.0
+P08,43,19,6.0,Apathy/Detachment,8.0,7.0
+P08,44,20,6.0,Flow (Deep Engagement),7.0,8.0
+P08,45,15,7.0,Heightened Arousal/Anxiety,8.0,8.0
+P08,46,24,7.0,Apathy/Detachment,8.0,9.0
+P08,47,10,5.0,Apathy/Detachment,8.0,9.0
+P08,48,25,6.0,Flow (Deep Engagement),9.0,8.0
+P09,1,21,2.0,Heightened Arousal/Anxiety,6.0,5.0
+P09,2,2,3.0,Heightened Arousal/Anxiety,6.0,6.0
+P09,3,35,2.0,Heightened Arousal/Anxiety,6.0,2.0
+P09,4,14,2.0,Heightened Arousal/Anxiety,9.0,5.0
+P09,5,38,3.0,Heightened Arousal/Anxiety,3.0,5.0
+P09,6,45,2.0,Flow (Deep Engagement),3.0,4.0
+P09,7,8,1.0,Heightened Arousal/Anxiety,9.0,1.0
+P09,8,6,2.0,Heightened Arousal/Anxiety,8.0,4.0
+P09,9,23,3.0,Heightened Arousal/Anxiety,6.0,4.0
+P09,10,7,1.0,Heightened Arousal/Anxiety,7.0,6.0
+P09,11,33,2.0,Heightened Arousal/Anxiety,6.0,3.0
+P09,12,29,2.0,Flow (Deep Engagement),3.0,5.0
+P09,13,44,2.0,Heightened Arousal/Anxiety,7.0,2.0
+P09,14,13,2.0,Heightened Arousal/Anxiety,2.0,2.0
+P09,15,11,6.0,Balanced/Normal,9.0,9.0
+P09,16,42,2.0,Flow (Deep Engagement),3.0,5.0
+P09,17,37,2.0,Flow (Deep Engagement),3.0,6.0
+P09,18,17,1.0,Balanced/Normal,4.0,4.0
+P09,19,18,2.0,Heightened Arousal/Anxiety,5.0,4.0
+P09,20,27,2.0,Heightened Arousal/Anxiety,5.0,4.0
+P09,21,36,2.0,Heightened Arousal/Anxiety,4.0,4.0
+P09,22,31,2.0,Heightened Arousal/Anxiety,6.0,4.0
+P09,23,1,3.0,Balanced/Normal,9.0,6.0
+P09,24,28,2.0,Flow (Deep Engagement),4.0,5.0
+P09,25,34,2.0,Heightened Arousal/Anxiety,7.0,6.0
+P09,26,5,2.0,Apathy/Detachment,1.0,7.0
+P09,27,9,2.0,Apathy/Detachment,1.0,6.0
+P09,28,4,2.0,Flow (Deep Engagement),1.0,4.0
+P09,29,48,2.0,Flow (Deep Engagement),4.0,4.0
+P09,30,16,2.0,Apathy/Detachment,7.0,3.0
+P09,31,40,2.0,Heightened Arousal/Anxiety,4.0,4.0
+P09,32,12,2.0,Apathy/Detachment,8.0,9.0
+P09,33,46,2.0,Flow (Deep Engagement),4.0,4.0
+P09,34,39,5.0,Flow (Deep Engagement),4.0,4.0
+P09,35,30,2.0,Heightened Arousal/Anxiety,2.0,5.0
+P09,36,43,2.0,Heightened Arousal/Anxiety,2.0,5.0
+P09,37,41,3.0,Apathy/Detachment,2.0,6.0
+P09,38,47,3.0,Flow (Deep Engagement),2.0,7.0
+P09,39,26,2.0,Heightened Arousal/Anxiety,2.0,5.0
+P09,40,3,,Heightened Arousal/Anxiety,1.0,8.0
+P09,41,22,1.0,Heightened Arousal/Anxiety,2.0,7.0
+P09,42,32,2.0,Heightened Arousal/Anxiety,3.0,5.0
+P09,43,19,2.0,Heightened Arousal/Anxiety,2.0,2.0
+P09,44,20,2.0,Apathy/Detachment,2.0,6.0
+P09,45,15,3.0,Apathy/Detachment,1.0,9.0
+P09,46,24,2.0,Heightened Arousal/Anxiety,2.0,3.0
+P09,47,10,2.0,Flow (Deep Engagement),1.0,7.0
+P09,48,25,2.0,Heightened Arousal/Anxiety,4.0,3.0
+P10,1,21,1.0,Balanced/Normal,9.0,9.0
+P10,2,2,3.0,Heightened Arousal/Anxiety,4.0,4.0
+P10,3,35,4.0,Balanced/Normal,7.0,6.0
+P10,4,14,3.0,Flow (Deep Engagement),5.0,6.0
+P10,5,38,1.0,Flow (Deep Engagement),8.0,9.0
+P10,6,45,3.0,Apathy/Detachment,4.0,6.0
+P10,7,8,5.0,Heightened Arousal/Anxiety,5.0,4.0
+P10,8,6,2.0,Flow (Deep Engagement),6.0,3.0
+P10,9,23,3.0,Flow (Deep Engagement),5.0,3.0
+P10,10,7,1.0,Flow (Deep Engagement),7.0,5.0
+P10,11,33,3.0,Balanced/Normal,5.0,7.0
+P10,12,29,5.0,Balanced/Normal,4.0,4.0
+P10,13,44,5.0,Flow (Deep Engagement),6.0,4.0
+P10,14,13,1.0,Flow (Deep Engagement),6.0,4.0
+P10,15,11,2.0,Balanced/Normal,3.0,7.0
+P10,16,42,4.0,Flow (Deep Engagement),5.0,6.0
+P10,17,37,2.0,Balanced/Normal,6.0,7.0
+P10,18,17,5.0,Heightened Arousal/Anxiety,5.0,6.0
+P10,19,18,4.0,Flow (Deep Engagement),6.0,4.0
+P10,20,27,1.0,Balanced/Normal,5.0,3.0
+P10,21,36,4.0,Balanced/Normal,7.0,5.0
+P10,22,31,1.0,Heightened Arousal/Anxiety,8.0,9.0
+P10,23,1,4.0,Balanced/Normal,5.0,4.0
+P10,24,28,3.0,Balanced/Normal,4.0,5.0
+P10,25,34,4.0,Balanced/Normal,5.0,5.0
+P10,26,5,6.0,Heightened Arousal/Anxiety,6.0,4.0
+P10,27,9,6.0,Heightened Arousal/Anxiety,5.0,3.0
+P10,28,4,4.0,Heightened Arousal/Anxiety,5.0,4.0
+P10,29,48,5.0,Flow (Deep Engagement),5.0,8.0
+P10,30,16,4.0,Flow (Deep Engagement),5.0,4.0
+P10,31,40,7.0,Heightened Arousal/Anxiety,1.0,2.0
+P10,32,12,6.0,Apathy/Detachment,6.0,5.0
+P10,33,46,3.0,Heightened Arousal/Anxiety,5.0,7.0
+P10,34,39,7.0,Heightened Arousal/Anxiety,5.0,3.0
+P10,35,30,4.0,Balanced/Normal,4.0,4.0
+P10,36,43,5.0,Flow (Deep Engagement),5.0,4.0
+P10,37,41,2.0,Heightened Arousal/Anxiety,8.0,3.0
+P10,38,47,5.0,Heightened Arousal/Anxiety,6.0,6.0
+P10,39,26,4.0,Flow (Deep Engagement),5.0,3.0
+P10,40,3,2.0,Heightened Arousal/Anxiety,5.0,6.0
+P10,41,22,5.0,Flow (Deep Engagement),5.0,4.0
+P10,42,32,5.0,Flow (Deep Engagement),3.0,4.0
+P10,43,19,4.0,Apathy/Detachment,6.0,4.0
+P10,44,20,7.0,Apathy/Detachment,1.0,2.0
+P10,45,15,3.0,Heightened Arousal/Anxiety,5.0,5.0
+P10,46,24,2.0,Flow (Deep Engagement),5.0,4.0
+P10,47,10,4.0,Balanced/Normal,3.0,5.0
+P10,48,25,6.0,Apathy/Detachment,2.0,2.0
+P11,1,21,2.0,Balanced/Normal,8.0,3.0
+P11,2,2,5.0,Heightened Arousal/Anxiety,9.0,7.0
+P11,3,35,1.0,Balanced/Normal,9.0,7.0
+P11,4,14,5.0,Balanced/Normal,9.0,4.0
+P11,5,38,5.0,Flow (Deep Engagement),8.0,6.0
+P11,6,45,5.0,Balanced/Normal,9.0,6.0
+P11,7,8,5.0,Heightened Arousal/Anxiety,9.0,7.0
+P11,8,6,5.0,Flow (Deep Engagement),9.0,6.0
+P11,9,23,1.0,Balanced/Normal,8.0,6.0
+P11,10,7,5.0,Flow (Deep Engagement),9.0,6.0
+P11,11,33,1.0,Balanced/Normal,6.0,2.0
+P11,12,29,3.0,Flow (Deep Engagement),7.0,4.0
+P11,13,44,5.0,Balanced/Normal,9.0,7.0
+P11,14,13,5.0,Balanced/Normal,9.0,4.0
+P11,15,11,5.0,Balanced/Normal,9.0,7.0
+P11,16,42,4.0,Flow (Deep Engagement),9.0,7.0
+P11,17,37,5.0,Balanced/Normal,8.0,6.0
+P11,18,17,2.0,Balanced/Normal,9.0,1.0
+P11,19,18,2.0,Flow (Deep Engagement),9.0,7.0
+P11,20,27,1.0,Balanced/Normal,9.0,6.0
+P11,21,36,4.0,Balanced/Normal,9.0,7.0
+P11,22,31,1.0,Flow (Deep Engagement),8.0,6.0
+P11,23,1,5.0,Balanced/Normal,7.0,3.0
+P11,24,28,2.0,Balanced/Normal,8.0,6.0
+P11,25,34,7.0,Heightened Arousal/Anxiety,1.0,8.0
+P11,26,5,7.0,Heightened Arousal/Anxiety,1.0,8.0
+P11,27,9,6.0,Apathy/Detachment,2.0,7.0
+P11,28,4,7.0,Heightened Arousal/Anxiety,1.0,9.0
+P11,29,48,6.0,Apathy/Detachment,1.0,8.0
+P11,30,16,6.0,Heightened Arousal/Anxiety,2.0,7.0
+P11,31,40,4.0,Heightened Arousal/Anxiety,4.0,6.0
+P11,32,12,6.0,Heightened Arousal/Anxiety,1.0,8.0
+P11,33,46,6.0,Heightened Arousal/Anxiety,2.0,8.0
+P11,34,39,6.0,Heightened Arousal/Anxiety,2.0,8.0
+P11,35,30,5.0,Flow (Deep Engagement),1.0,8.0
+P11,36,43,5.0,Flow (Deep Engagement),2.0,6.0
+P11,37,41,5.0,Flow (Deep Engagement),5.0,5.0
+P11,38,47,7.0,Heightened Arousal/Anxiety,1.0,8.0
+P11,39,26,6.0,Flow (Deep Engagement),3.0,7.0
+P11,40,3,6.0,Heightened Arousal/Anxiety,2.0,6.0
+P11,41,22,7.0,Heightened Arousal/Anxiety,1.0,8.0
+P11,42,32,6.0,Heightened Arousal/Anxiety,2.0,7.0
+P11,43,19,6.0,Heightened Arousal/Anxiety,2.0,7.0
+P11,44,20,7.0,Heightened Arousal/Anxiety,1.0,8.0
+P11,45,15,6.0,Heightened Arousal/Anxiety,2.0,7.0
+P11,46,24,6.0,Heightened Arousal/Anxiety,3.0,6.0
+P11,47,10,6.0,Flow (Deep Engagement),1.0,6.0
+P11,48,25,6.0,Heightened Arousal/Anxiety,3.0,6.0
+P12,1,21,3.0,Heightened Arousal/Anxiety,7.0,4.0
+P12,2,2,4.0,Balanced/Normal,7.0,5.0
+P12,3,35,3.0,Balanced/Normal,6.0,3.0
+P12,4,14,3.0,Heightened Arousal/Anxiety,4.0,4.0
+P12,5,38,5.0,Balanced/Normal,7.0,3.0
+P12,6,45,5.0,Apathy/Detachment,6.0,2.0
+P12,7,8,4.0,Balanced/Normal,7.0,4.0
+P12,8,6,6.0,Flow (Deep Engagement),6.0,5.0
+P12,9,23,3.0,Heightened Arousal/Anxiety,8.0,3.0
+P12,10,7,4.0,Heightened Arousal/Anxiety,8.0,5.0
+P12,11,33,6.0,Balanced/Normal,7.0,3.0
+P12,12,29,3.0,Balanced/Normal,7.0,3.0
+P12,13,44,3.0,Balanced/Normal,7.0,4.0
+P12,14,13,6.0,Heightened Arousal/Anxiety,6.0,4.0
+P12,15,11,5.0,Balanced/Normal,6.0,3.0
+P12,16,42,4.0,Balanced/Normal,5.0,2.0
+P12,17,37,4.0,Balanced/Normal,5.0,2.0
+P12,18,17,3.0,Balanced/Normal,8.0,3.0
+P12,19,18,4.0,Balanced/Normal,7.0,3.0
+P12,20,27,3.0,Balanced/Normal,8.0,2.0
+P12,21,36,4.0,Balanced/Normal,7.0,2.0
+P12,22,31,4.0,Flow (Deep Engagement),8.0,3.0
+P12,23,1,5.0,Flow (Deep Engagement),8.0,5.0
+P12,24,28,3.0,Balanced/Normal,5.0,3.0
+P12,25,34,7.0,Balanced/Normal,3.0,4.0
+P12,26,5,7.0,Heightened Arousal/Anxiety,2.0,3.0
+P12,27,9,6.0,Heightened Arousal/Anxiety,4.0,3.0
+P12,28,4,5.0,Apathy/Detachment,3.0,3.0
+P12,29,48,5.0,Balanced/Normal,7.0,4.0
+P12,30,16,6.0,Heightened Arousal/Anxiety,5.0,4.0
+P12,31,40,3.0,Heightened Arousal/Anxiety,7.0,4.0
+P12,32,12,3.0,Heightened Arousal/Anxiety,4.0,4.0
+P12,33,46,3.0,Balanced/Normal,7.0,3.0
+P12,34,39,3.0,Balanced/Normal,7.0,3.0
+P12,35,30,6.0,Balanced/Normal,8.0,3.0
+P12,36,43,4.0,Balanced/Normal,6.0,2.0
+P12,37,41,2.0,Flow (Deep Engagement),6.0,2.0
+P12,38,47,4.0,Balanced/Normal,5.0,2.0
+P12,39,26,3.0,Balanced/Normal,2.0,4.0
+P12,40,3,5.0,Flow (Deep Engagement),6.0,5.0
+P12,41,22,2.0,Heightened Arousal/Anxiety,5.0,4.0
+P12,42,32,5.0,Balanced/Normal,8.0,3.0
+P12,43,19,3.0,Balanced/Normal,7.0,5.0
+P12,44,20,7.0,Heightened Arousal/Anxiety,2.0,3.0
+P12,45,15,6.0,Heightened Arousal/Anxiety,3.0,4.0
+P12,46,24,3.0,Balanced/Normal,3.0,5.0
+P12,47,10,5.0,Balanced/Normal,7.0,2.0
+P12,48,25,3.0,Balanced/Normal,7.0,3.0
+P13,1,21,6.0,Flow (Deep Engagement),5.0,6.0
+P13,2,2,3.0,Heightened Arousal/Anxiety,3.0,4.0
+P13,3,35,4.0,Apathy/Detachment,4.0,4.0
+P13,4,14,2.0,Flow (Deep Engagement),7.0,5.0
+P13,5,38,4.0,Flow (Deep Engagement),5.0,5.0
+P13,6,45,3.0,Flow (Deep Engagement),5.0,4.0
+P13,7,8,4.0,Flow (Deep Engagement),4.0,3.0
+P13,8,6,3.0,Flow (Deep Engagement),2.0,1.0
+P13,9,23,5.0,Flow (Deep Engagement),8.0,6.0
+P13,10,7,2.0,Heightened Arousal/Anxiety,2.0,8.0
+P13,11,33,3.0,Heightened Arousal/Anxiety,6.0,5.0
+P13,12,29,3.0,Flow (Deep Engagement),4.0,4.0
+P13,13,44,4.0,Heightened Arousal/Anxiety,4.0,4.0
+P13,14,13,2.0,Flow (Deep Engagement),6.0,6.0
+P13,15,11,4.0,Heightened Arousal/Anxiety,3.0,2.0
+P13,16,42,3.0,Heightened Arousal/Anxiety,5.0,4.0
+P13,17,37,4.0,Heightened Arousal/Anxiety,3.0,3.0
+P13,18,17,4.0,Heightened Arousal/Anxiety,4.0,6.0
+P13,19,18,4.0,Flow (Deep Engagement),5.0,6.0
+P13,20,27,3.0,Flow (Deep Engagement),4.0,4.0
+P13,21,36,4.0,Flow (Deep Engagement),5.0,5.0
+P13,22,31,4.0,Heightened Arousal/Anxiety,5.0,4.0
+P13,23,1,4.0,Flow (Deep Engagement),4.0,4.0
+P13,24,28,4.0,Flow (Deep Engagement),3.0,5.0
+P13,25,34,4.0,Flow (Deep Engagement),4.0,3.0
+P13,26,5,7.0,Balanced/Normal,3.0,2.0
+P13,27,9,4.0,Heightened Arousal/Anxiety,4.0,5.0
+P13,28,4,2.0,Heightened Arousal/Anxiety,3.0,2.0
+P13,29,48,4.0,Flow (Deep Engagement),5.0,4.0
+P13,30,16,4.0,Heightened Arousal/Anxiety,4.0,4.0
+P13,31,40,4.0,Flow (Deep Engagement),5.0,7.0
+P13,32,12,3.0,Apathy/Detachment,4.0,3.0
+P13,33,46,3.0,Flow (Deep Engagement),4.0,3.0
+P13,34,39,3.0,Apathy/Detachment,3.0,4.0
+P13,35,30,4.0,Heightened Arousal/Anxiety,3.0,4.0
+P13,36,43,5.0,Flow (Deep Engagement),4.0,6.0
+P13,37,41,3.0,Flow (Deep Engagement),5.0,5.0
+P13,38,47,5.0,Flow (Deep Engagement),5.0,4.0
+P13,39,26,4.0,Flow (Deep Engagement),3.0,5.0
+P13,40,3,3.0,Balanced/Normal,3.0,2.0
+P13,41,22,7.0,Apathy/Detachment,2.0,2.0
+P13,42,32,4.0,Heightened Arousal/Anxiety,5.0,5.0
+P13,43,19,5.0,Flow (Deep Engagement),6.0,5.0
+P13,44,20,4.0,Flow (Deep Engagement),5.0,4.0
+P13,45,15,3.0,Apathy/Detachment,3.0,5.0
+P13,46,24,5.0,Heightened Arousal/Anxiety,5.0,4.0
+P13,47,10,4.0,Heightened Arousal/Anxiety,3.0,5.0
+P13,48,25,5.0,Apathy/Detachment,3.0,3.0
+P14,1,21,1.0,Balanced/Normal,6.0,1.0
+P14,2,2,1.0,Balanced/Normal,6.0,2.0
+P14,3,35,1.0,Balanced/Normal,8.0,5.0
+P14,4,14,1.0,Balanced/Normal,6.0,2.0
+P14,5,38,1.0,Balanced/Normal,8.0,2.0
+P14,6,45,3.0,Balanced/Normal,5.0,3.0
+P14,7,8,1.0,Balanced/Normal,6.0,2.0
+P14,8,6,1.0,Balanced/Normal,6.0,2.0
+P14,9,23,1.0,Balanced/Normal,7.0,3.0
+P14,10,7,1.0,Heightened Arousal/Anxiety,7.0,1.0
+P14,11,33,1.0,Balanced/Normal,6.0,6.0
+P14,12,29,4.0,Balanced/Normal,6.0,3.0
+P14,13,44,1.0,Balanced/Normal,9.0,9.0
+P14,14,13,1.0,Balanced/Normal,8.0,3.0
+P14,15,11,1.0,Balanced/Normal,7.0,1.0
+P14,16,42,1.0,Balanced/Normal,8.0,4.0
+P14,17,37,1.0,Balanced/Normal,6.0,3.0
+P14,18,17,1.0,Balanced/Normal,6.0,1.0
+P14,19,18,1.0,Balanced/Normal,9.0,3.0
+P14,20,27,1.0,Balanced/Normal,7.0,7.0
+P14,21,36,1.0,Balanced/Normal,7.0,1.0
+P14,22,31,1.0,Balanced/Normal,6.0,2.0
+P14,23,1,1.0,Balanced/Normal,8.0,4.0
+P14,24,28,1.0,Balanced/Normal,8.0,4.0
+P14,25,34,7.0,Apathy/Detachment,1.0,9.0
+P14,26,5,7.0,Heightened Arousal/Anxiety,2.0,6.0
+P14,27,9,7.0,Apathy/Detachment,5.0,6.0
+P14,28,4,7.0,Heightened Arousal/Anxiety,2.0,7.0
+P14,29,48,7.0,Apathy/Detachment,1.0,8.0
+P14,30,16,7.0,Heightened Arousal/Anxiety,1.0,8.0
+P14,31,40,5.0,Heightened Arousal/Anxiety,2.0,6.0
+P14,32,12,7.0,Apathy/Detachment,1.0,7.0
+P14,33,46,7.0,Apathy/Detachment,2.0,5.0
+P14,34,39,7.0,Heightened Arousal/Anxiety,2.0,8.0
+P14,35,30,7.0,Balanced/Normal,3.0,5.0
+P14,36,43,7.0,Heightened Arousal/Anxiety,2.0,6.0
+P14,37,41,4.0,Flow (Deep Engagement),4.0,5.0
+P14,38,47,7.0,Apathy/Detachment,1.0,8.0
+P14,39,26,1.0,Balanced/Normal,5.0,5.0
+P14,40,3,,Balanced/Normal,6.0,2.0
+P14,41,22,7.0,Heightened Arousal/Anxiety,1.0,9.0
+P14,42,32,7.0,Apathy/Detachment,3.0,4.0
+P14,43,19,6.0,Balanced/Normal,6.0,7.0
+P14,44,20,7.0,Heightened Arousal/Anxiety,1.0,9.0
+P14,45,15,6.0,Heightened Arousal/Anxiety,1.0,6.0
+P14,46,24,6.0,Apathy/Detachment,2.0,6.0
+P14,47,10,5.0,Apathy/Detachment,2.0,7.0
+P14,48,25,6.0,Apathy/Detachment,2.0,5.0
+P15,1,21,6.0,Heightened Arousal/Anxiety,9.0,1.0
+P15,2,2,6.0,Balanced/Normal,9.0,1.0
+P15,3,35,2.0,Balanced/Normal,7.0,1.0
+P15,4,14,6.0,Balanced/Normal,9.0,1.0
+P15,5,38,3.0,Balanced/Normal,9.0,1.0
+P15,6,45,2.0,Balanced/Normal,8.0,1.0
+P15,7,8,5.0,Balanced/Normal,9.0,1.0
+P15,8,6,6.0,Balanced/Normal,9.0,1.0
+P15,9,23,7.0,Balanced/Normal,9.0,1.0
+P15,10,7,4.0,Balanced/Normal,9.0,1.0
+P15,11,33,5.0,Balanced/Normal,5.0,1.0
+P15,12,29,3.0,Balanced/Normal,8.0,1.0
+P15,13,44,2.0,Balanced/Normal,8.0,1.0
+P15,14,13,3.0,Balanced/Normal,9.0,1.0
+P15,15,11,6.0,Balanced/Normal,9.0,1.0
+P15,16,42,5.0,Flow (Deep Engagement),9.0,1.0
+P15,17,37,5.0,Balanced/Normal,9.0,1.0
+P15,18,17,6.0,Heightened Arousal/Anxiety,9.0,1.0
+P15,19,18,6.0,Balanced/Normal,9.0,1.0
+P15,20,27,3.0,Flow (Deep Engagement),7.0,3.0
+P15,21,36,4.0,Balanced/Normal,7.0,1.0
+P15,22,31,3.0,Balanced/Normal,9.0,1.0
+P15,23,1,6.0,Balanced/Normal,9.0,1.0
+P15,24,28,4.0,Balanced/Normal,9.0,1.0
+P15,25,34,7.0,Flow (Deep Engagement),1.0,9.0
+P15,26,5,6.0,Flow (Deep Engagement),1.0,7.0
+P15,27,9,7.0,Apathy/Detachment,1.0,8.0
+P15,28,4,7.0,Heightened Arousal/Anxiety,1.0,8.0
+P15,29,48,6.0,Heightened Arousal/Anxiety,3.0,6.0
+P15,30,16,6.0,Heightened Arousal/Anxiety,1.0,8.0
+P15,31,40,7.0,Heightened Arousal/Anxiety,1.0,4.0
+P15,32,12,4.0,Heightened Arousal/Anxiety,4.0,3.0
+P15,33,46,7.0,Heightened Arousal/Anxiety,1.0,7.0
+P15,34,39,4.0,Balanced/Normal,9.0,1.0
+P15,35,30,7.0,Flow (Deep Engagement),1.0,8.0
+P15,36,43,7.0,Heightened Arousal/Anxiety,8.0,1.0
+P15,37,41,7.0,Flow (Deep Engagement),1.0,5.0
+P15,38,47,7.0,Flow (Deep Engagement),1.0,9.0
+P15,39,26,5.0,Heightened Arousal/Anxiety,7.0,3.0
+P15,40,3,7.0,Balanced/Normal,3.0,3.0
+P15,41,22,7.0,Heightened Arousal/Anxiety,1.0,9.0
+P15,42,32,3.0,Balanced/Normal,5.0,2.0
+P15,43,19,7.0,Flow (Deep Engagement),1.0,5.0
+P15,44,20,7.0,Heightened Arousal/Anxiety,1.0,9.0
+P15,45,15,7.0,Flow (Deep Engagement),1.0,6.0
+P15,46,24,5.0,Balanced/Normal,5.0,2.0
+P15,47,10,6.0,Flow (Deep Engagement),1.0,6.0
+P15,48,25,5.0,Balanced/Normal,3.0,4.0
+P16,1,21,1.0,Balanced/Normal,5.0,2.0
+P16,2,2,1.0,Balanced/Normal,8.0,6.0
+P16,3,35,1.0,Balanced/Normal,7.0,1.0
+P16,4,14,1.0,Balanced/Normal,9.0,1.0
+P16,5,38,1.0,Balanced/Normal,7.0,1.0
+P16,6,45,1.0,Balanced/Normal,9.0,2.0
+P16,7,8,1.0,Balanced/Normal,8.0,2.0
+P16,8,6,1.0,Balanced/Normal,8.0,1.0
+P16,9,23,1.0,Balanced/Normal,9.0,1.0
+P16,10,7,1.0,Balanced/Normal,8.0,4.0
+P16,11,33,1.0,Balanced/Normal,8.0,1.0
+P16,12,29,3.0,Heightened Arousal/Anxiety,4.0,4.0
+P16,13,44,1.0,Balanced/Normal,9.0,1.0
+P16,14,13,1.0,Balanced/Normal,9.0,1.0
+P16,15,11,1.0,Balanced/Normal,8.0,2.0
+P16,16,42,1.0,Balanced/Normal,9.0,1.0
+P16,17,37,1.0,Balanced/Normal,7.0,1.0
+P16,18,17,1.0,Balanced/Normal,8.0,1.0
+P16,19,18,3.0,Heightened Arousal/Anxiety,3.0,6.0
+P16,20,27,1.0,Balanced/Normal,9.0,1.0
+P16,21,36,1.0,Balanced/Normal,7.0,1.0
+P16,22,31,1.0,Balanced/Normal,7.0,1.0
+P16,23,1,1.0,Balanced/Normal,8.0,6.0
+P16,24,28,1.0,Balanced/Normal,9.0,1.0
+P16,25,34,7.0,Heightened Arousal/Anxiety,1.0,9.0
+P16,26,5,6.0,Heightened Arousal/Anxiety,2.0,7.0
+P16,27,9,5.0,Heightened Arousal/Anxiety,2.0,6.0
+P16,28,4,7.0,Heightened Arousal/Anxiety,1.0,8.0
+P16,29,48,4.0,Heightened Arousal/Anxiety,3.0,5.0
+P16,30,16,7.0,Heightened Arousal/Anxiety,1.0,8.0
+P16,31,40,7.0,Heightened Arousal/Anxiety,1.0,8.0
+P16,32,12,7.0,Heightened Arousal/Anxiety,1.0,8.0
+P16,33,46,6.0,Heightened Arousal/Anxiety,3.0,5.0
+P16,34,39,5.0,Heightened Arousal/Anxiety,2.0,5.0
+P16,35,30,6.0,Heightened Arousal/Anxiety,1.0,6.0
+P16,36,43,1.0,Balanced/Normal,6.0,1.0
+P16,37,41,4.0,Heightened Arousal/Anxiety,3.0,5.0
+P16,38,47,7.0,Heightened Arousal/Anxiety,2.0,7.0
+P16,39,26,7.0,Heightened Arousal/Anxiety,2.0,7.0
+P16,40,3,7.0,Heightened Arousal/Anxiety,1.0,8.0
+P16,41,22,6.0,Heightened Arousal/Anxiety,1.0,7.0
+P16,42,32,4.0,Heightened Arousal/Anxiety,4.0,3.0
+P16,43,19,6.0,Heightened Arousal/Anxiety,1.0,7.0
+P16,44,20,7.0,Heightened Arousal/Anxiety,1.0,8.0
+P16,45,15,5.0,Heightened Arousal/Anxiety,3.0,5.0
+P16,46,24,5.0,Heightened Arousal/Anxiety,2.0,5.0
+P16,47,10,7.0,Heightened Arousal/Anxiety,1.0,6.0
+P16,48,25,3.0,Heightened Arousal/Anxiety,2.0,4.0
+P17,1,21,1.0,Balanced/Normal,7.0,2.0
+P17,2,2,1.0,Flow (Deep Engagement),8.0,6.0
+P17,3,35,1.0,Balanced/Normal,6.0,2.0
+P17,4,14,1.0,Balanced/Normal,6.0,2.0
+P17,5,38,2.0,Balanced/Normal,5.0,4.0
+P17,6,45,1.0,Balanced/Normal,8.0,3.0
+P17,7,8,1.0,Balanced/Normal,8.0,4.0
+P17,8,6,1.0,Flow (Deep Engagement),7.0,5.0
+P17,9,23,1.0,Balanced/Normal,7.0,5.0
+P17,10,7,1.0,Balanced/Normal,8.0,7.0
+P17,11,33,1.0,Balanced/Normal,5.0,4.0
+P17,12,29,3.0,Heightened Arousal/Anxiety,4.0,4.0
+P17,13,44,1.0,Balanced/Normal,8.0,6.0
+P17,14,13,1.0,Balanced/Normal,7.0,4.0
+P17,15,11,1.0,Balanced/Normal,8.0,3.0
+P17,16,42,1.0,Flow (Deep Engagement),8.0,4.0
+P17,17,37,1.0,Balanced/Normal,8.0,5.0
+P17,18,17,1.0,Balanced/Normal,8.0,4.0
+P17,19,18,1.0,Flow (Deep Engagement),7.0,5.0
+P17,20,27,1.0,Balanced/Normal,7.0,5.0
+P17,21,36,1.0,Balanced/Normal,8.0,2.0
+P17,22,31,1.0,Flow (Deep Engagement),8.0,4.0
+P17,23,1,1.0,Flow (Deep Engagement),6.0,4.0
+P17,24,28,1.0,Balanced/Normal,7.0,1.0
+P17,25,34,7.0,Apathy/Detachment,1.0,7.0
+P17,26,5,7.0,Apathy/Detachment,2.0,3.0
+P17,27,9,7.0,Apathy/Detachment,1.0,7.0
+P17,28,4,7.0,Heightened Arousal/Anxiety,1.0,7.0
+P17,29,48,6.0,Apathy/Detachment,2.0,5.0
+P17,30,16,7.0,Heightened Arousal/Anxiety,1.0,6.0
+P17,31,40,6.0,Apathy/Detachment,3.0,6.0
+P17,32,12,7.0,Heightened Arousal/Anxiety,1.0,7.0
+P17,33,46,7.0,Heightened Arousal/Anxiety,2.0,6.0
+P17,34,39,4.0,Heightened Arousal/Anxiety,3.0,4.0
+P17,35,30,6.0,Heightened Arousal/Anxiety,3.0,7.0
+P17,36,43,5.0,Apathy/Detachment,2.0,3.0
+P17,37,41,4.0,Flow (Deep Engagement),4.0,5.0
+P17,38,47,7.0,Apathy/Detachment,1.0,6.0
+P17,39,26,5.0,Apathy/Detachment,2.0,3.0
+P17,40,3,7.0,Apathy/Detachment,1.0,7.0
+P17,41,22,6.0,Heightened Arousal/Anxiety,2.0,7.0
+P17,42,32,3.0,Apathy/Detachment,3.0,4.0
+P17,43,19,6.0,Heightened Arousal/Anxiety,2.0,6.0
+P17,44,20,7.0,Heightened Arousal/Anxiety,1.0,7.0
+P17,45,15,5.0,Apathy/Detachment,3.0,4.0
+P17,46,24,4.0,Apathy/Detachment,4.0,4.0
+P17,47,10,6.0,Apathy/Detachment,2.0,4.0
+P17,48,25,3.0,Apathy/Detachment,4.0,3.0
+P18,1,21,2.0,Flow (Deep Engagement),6.0,8.0
+P18,2,2,1.0,Balanced/Normal,6.0,5.0
+P18,3,35,1.0,Balanced/Normal,6.0,7.0
+P18,4,14,1.0,Balanced/Normal,7.0,8.0
+P18,5,38,1.0,Balanced/Normal,6.0,7.0
+P18,6,45,1.0,Balanced/Normal,6.0,8.0
+P18,7,8,1.0,Balanced/Normal,7.0,6.0
+P18,8,6,2.0,Balanced/Normal,6.0,7.0
+P18,9,23,1.0,Balanced/Normal,7.0,8.0
+P18,10,7,1.0,Balanced/Normal,7.0,6.0
+P18,11,33,1.0,Balanced/Normal,6.0,3.0
+P18,12,29,2.0,Balanced/Normal,6.0,4.0
+P18,13,44,1.0,Balanced/Normal,7.0,8.0
+P18,14,13,1.0,Balanced/Normal,7.0,8.0
+P18,15,11,1.0,Balanced/Normal,7.0,6.0
+P18,16,42,1.0,Balanced/Normal,6.0,8.0
+P18,17,37,1.0,Balanced/Normal,7.0,6.0
+P18,18,17,1.0,Balanced/Normal,7.0,8.0
+P18,19,18,3.0,Heightened Arousal/Anxiety,8.0,9.0
+P18,20,27,1.0,Balanced/Normal,7.0,4.0
+P18,21,36,6.0,Balanced/Normal,6.0,7.0
+P18,22,31,3.0,Balanced/Normal,3.0,6.0
+P18,23,1,2.0,Balanced/Normal,7.0,8.0
+P18,24,28,1.0,Balanced/Normal,7.0,2.0
+P18,25,34,7.0,Heightened Arousal/Anxiety,1.0,3.0
+P18,26,5,7.0,Heightened Arousal/Anxiety,2.0,8.0
+P18,27,9,7.0,Heightened Arousal/Anxiety,2.0,7.0
+P18,28,4,7.0,Heightened Arousal/Anxiety,2.0,8.0
+P18,29,48,6.0,Apathy/Detachment,1.0,3.0
+P18,30,16,6.0,Flow (Deep Engagement),2.0,8.0
+P18,31,40,6.0,Heightened Arousal/Anxiety,2.0,7.0
+P18,32,12,7.0,Heightened Arousal/Anxiety,1.0,7.0
+P18,33,46,7.0,Flow (Deep Engagement),2.0,7.0
+P18,34,39,2.0,Heightened Arousal/Anxiety,5.0,7.0
+P18,35,30,4.0,Heightened Arousal/Anxiety,4.0,6.0
+P18,36,43,2.0,Heightened Arousal/Anxiety,2.0,7.0
+P18,37,41,3.0,Heightened Arousal/Anxiety,3.0,7.0
+P18,38,47,6.0,Apathy/Detachment,1.0,7.0
+P18,39,26,2.0,Apathy/Detachment,3.0,3.0
+P18,40,3,6.0,Flow (Deep Engagement),3.0,7.0
+P18,41,22,6.0,Heightened Arousal/Anxiety,1.0,8.0
+P18,42,32,6.0,Heightened Arousal/Anxiety,2.0,6.0
+P18,43,19,4.0,Heightened Arousal/Anxiety,3.0,7.0
+P18,44,20,7.0,Heightened Arousal/Anxiety,1.0,8.0
+P18,45,15,6.0,Flow (Deep Engagement),2.0,7.0
+P18,46,24,3.0,Heightened Arousal/Anxiety,4.0,8.0
+P18,47,10,6.0,Heightened Arousal/Anxiety,2.0,6.0
+P18,48,25,5.0,Heightened Arousal/Anxiety,2.0,7.0
+P19,1,21,1.0,Balanced/Normal,9.0,1.0
+P19,2,2,1.0,Flow (Deep Engagement),9.0,1.0
+P19,3,35,1.0,Balanced/Normal,9.0,1.0
+P19,4,14,1.0,Balanced/Normal,9.0,1.0
+P19,5,38,1.0,Balanced/Normal,9.0,1.0
+P19,6,45,1.0,Balanced/Normal,9.0,1.0
+P19,7,8,1.0,Balanced/Normal,9.0,2.0
+P19,8,6,1.0,Balanced/Normal,9.0,1.0
+P19,9,23,1.0,Balanced/Normal,9.0,1.0
+P19,10,7,1.0,Flow (Deep Engagement),9.0,6.0
+P19,11,33,1.0,Balanced/Normal,9.0,1.0
+P19,12,29,1.0,Balanced/Normal,9.0,1.0
+P19,13,44,1.0,Balanced/Normal,9.0,1.0
+P19,14,13,1.0,Balanced/Normal,9.0,1.0
+P19,15,11,1.0,Balanced/Normal,9.0,1.0
+P19,16,42,1.0,Balanced/Normal,9.0,1.0
+P19,17,37,1.0,Balanced/Normal,9.0,1.0
+P19,18,17,1.0,Balanced/Normal,9.0,1.0
+P19,19,18,1.0,Balanced/Normal,9.0,1.0
+P19,20,27,1.0,Balanced/Normal,9.0,1.0
+P19,21,36,1.0,Balanced/Normal,9.0,1.0
+P19,22,31,1.0,Balanced/Normal,9.0,1.0
+P19,23,1,1.0,Balanced/Normal,9.0,3.0
+P19,24,28,1.0,Balanced/Normal,9.0,1.0
+P19,25,34,7.0,Heightened Arousal/Anxiety,1.0,7.0
+P19,26,5,6.0,Balanced/Normal,3.0,5.0
+P19,27,9,3.0,Balanced/Normal,7.0,3.0
+P19,28,4,6.0,Heightened Arousal/Anxiety,3.0,7.0
+P19,29,48,6.0,Balanced/Normal,3.0,6.0
+P19,30,16,4.0,Heightened Arousal/Anxiety,4.0,3.0
+P19,31,40,2.0,Balanced/Normal,7.0,1.0
+P19,32,12,6.0,Heightened Arousal/Anxiety,2.0,7.0
+P19,33,46,6.0,Heightened Arousal/Anxiety,3.0,7.0
+P19,34,39,3.0,Balanced/Normal,7.0,2.0
+P19,35,30,5.0,Heightened Arousal/Anxiety,5.0,6.0
+P19,36,43,1.0,Balanced/Normal,7.0,1.0
+P19,37,41,5.0,Flow (Deep Engagement),4.0,7.0
+P19,38,47,6.0,Heightened Arousal/Anxiety,3.0,7.0
+P19,39,26,4.0,Flow (Deep Engagement),5.0,4.0
+P19,40,3,4.0,Flow (Deep Engagement),5.0,5.0
+P19,41,22,5.0,Balanced/Normal,4.0,3.0
+P19,42,32,3.0,Balanced/Normal,7.0,2.0
+P19,43,19,2.0,Balanced/Normal,7.0,3.0
+P19,44,20,7.0,Heightened Arousal/Anxiety,4.0,7.0
+P19,45,15,3.0,Balanced/Normal,6.0,3.0
+P19,46,24,4.0,Heightened Arousal/Anxiety,4.0,4.0
+P19,47,10,4.0,Balanced/Normal,4.0,4.0
+P19,48,25,1.0,Balanced/Normal,7.0,1.0
+P20,1,21,3.0,Flow (Deep Engagement),5.0,5.0
+P20,2,2,6.0,Flow (Deep Engagement),7.0,8.0
+P20,3,35,2.0,Balanced/Normal,8.0,1.0
+P20,4,14,5.0,Heightened Arousal/Anxiety,6.0,5.0
+P20,5,38,2.0,Balanced/Normal,7.0,3.0
+P20,6,45,1.0,Flow (Deep Engagement),6.0,6.0
+P20,7,8,4.0,Flow (Deep Engagement),8.0,8.0
+P20,8,6,6.0,Flow (Deep Engagement),8.0,7.0
+P20,9,23,2.0,Flow (Deep Engagement),7.0,8.0
+P20,10,7,5.0,Heightened Arousal/Anxiety,6.0,7.0
+P20,11,33,1.0,Balanced/Normal,7.0,2.0
+P20,12,29,3.0,Flow (Deep Engagement),7.0,7.0
+P20,13,44,2.0,Flow (Deep Engagement),7.0,5.0
+P20,14,13,4.0,Flow (Deep Engagement),8.0,6.0
+P20,15,11,4.0,Flow (Deep Engagement),9.0,8.0
+P20,16,42,2.0,Flow (Deep Engagement),7.0,5.0
+P20,17,37,1.0,Flow (Deep Engagement),8.0,5.0
+P20,18,17,4.0,Flow (Deep Engagement),7.0,7.0
+P20,19,18,4.0,Heightened Arousal/Anxiety,6.0,4.0
+P20,20,27,3.0,Flow (Deep Engagement),6.0,6.0
+P20,21,36,3.0,Balanced/Normal,7.0,1.0
+P20,22,31,3.0,Flow (Deep Engagement),7.0,8.0
+P20,23,1,5.0,Flow (Deep Engagement),8.0,6.0
+P20,24,28,3.0,Flow (Deep Engagement),8.0,5.0
+P20,25,34,7.0,Apathy/Detachment,2.0,5.0
+P20,26,5,7.0,Heightened Arousal/Anxiety,1.0,2.0
+P20,27,9,7.0,Flow (Deep Engagement),4.0,4.0
+P20,28,4,7.0,Heightened Arousal/Anxiety,2.0,2.0
+P20,29,48,7.0,Apathy/Detachment,1.0,4.0
+P20,30,16,7.0,Heightened Arousal/Anxiety,3.0,3.0
+P20,31,40,6.0,Apathy/Detachment,3.0,4.0
+P20,32,12,7.0,Heightened Arousal/Anxiety,3.0,3.0
+P20,33,46,5.0,Heightened Arousal/Anxiety,7.0,5.0
+P20,34,39,3.0,Flow (Deep Engagement),4.0,2.0
+P20,35,30,7.0,Heightened Arousal/Anxiety,2.0,2.0
+P20,36,43,1.0,Balanced/Normal,5.0,5.0
+P20,37,41,6.0,Apathy/Detachment,5.0,6.0
+P20,38,47,7.0,Heightened Arousal/Anxiety,2.0,1.0
+P20,39,26,7.0,Flow (Deep Engagement),5.0,6.0
+P20,40,3,7.0,Heightened Arousal/Anxiety,3.0,3.0
+P20,41,22,6.0,Heightened Arousal/Anxiety,6.0,2.0
+P20,42,32,5.0,Heightened Arousal/Anxiety,5.0,5.0
+P20,43,19,6.0,Heightened Arousal/Anxiety,7.0,6.0
+P20,44,20,7.0,Heightened Arousal/Anxiety,2.0,2.0
+P20,45,15,7.0,Heightened Arousal/Anxiety,3.0,4.0
+P20,46,24,4.0,Flow (Deep Engagement),6.0,6.0
+P20,47,10,7.0,Flow (Deep Engagement),4.0,2.0
+P20,48,25,4.0,Heightened Arousal/Anxiety,5.0,5.0
+P21,1,21,1.0,Balanced/Normal,6.0,2.0
+P21,2,2,1.0,Flow (Deep Engagement),7.0,2.0
+P21,3,35,1.0,Balanced/Normal,7.0,2.0
+P21,4,14,1.0,Balanced/Normal,7.0,2.0
+P21,5,38,2.0,Balanced/Normal,5.0,2.0
+P21,6,45,1.0,Balanced/Normal,7.0,2.0
+P21,7,8,1.0,Flow (Deep Engagement),6.0,2.0
+P21,8,6,1.0,Balanced/Normal,6.0,2.0
+P21,9,23,1.0,Balanced/Normal,7.0,2.0
+P21,10,7,1.0,Heightened Arousal/Anxiety,5.0,2.0
+P21,11,33,1.0,Balanced/Normal,5.0,2.0
+P21,12,29,1.0,Balanced/Normal,5.0,2.0
+P21,13,44,1.0,Balanced/Normal,7.0,2.0
+P21,14,13,1.0,Balanced/Normal,7.0,2.0
+P21,15,11,1.0,Flow (Deep Engagement),6.0,2.0
+P21,16,42,1.0,Balanced/Normal,7.0,2.0
+P21,17,37,1.0,Balanced/Normal,7.0,2.0
+P21,18,17,1.0,Balanced/Normal,7.0,2.0
+P21,19,18,1.0,Balanced/Normal,7.0,2.0
+P21,20,27,1.0,Balanced/Normal,7.0,2.0
+P21,21,36,1.0,Balanced/Normal,7.0,2.0
+P21,22,31,1.0,Balanced/Normal,6.0,2.0
+P21,23,1,1.0,Balanced/Normal,4.0,2.0
+P21,24,28,1.0,Balanced/Normal,5.0,2.0
+P21,25,34,6.0,Apathy/Detachment,2.0,2.0
+P21,26,5,5.0,Heightened Arousal/Anxiety,1.0,2.0
+P21,27,9,3.0,Apathy/Detachment,2.0,2.0
+P21,28,4,5.0,Heightened Arousal/Anxiety,1.0,2.0
+P21,29,48,3.0,Balanced/Normal,3.0,2.0
+P21,30,16,5.0,Heightened Arousal/Anxiety,7.0,2.0
+P21,31,40,4.0,Balanced/Normal,3.0,2.0
+P21,32,12,5.0,Heightened Arousal/Anxiety,6.0,2.0
+P21,33,46,5.0,Apathy/Detachment,2.0,2.0
+P21,34,39,4.0,Apathy/Detachment,4.0,2.0
+P21,35,30,5.0,Heightened Arousal/Anxiety,3.0,2.0
+P21,36,43,3.0,Apathy/Detachment,4.0,2.0
+P21,37,41,4.0,Heightened Arousal/Anxiety,3.0,2.0
+P21,38,47,4.0,Apathy/Detachment,3.0,2.0
+P21,39,26,4.0,Apathy/Detachment,3.0,2.0
+P21,40,3,4.0,Heightened Arousal/Anxiety,2.0,2.0
+P21,41,22,4.0,Heightened Arousal/Anxiety,3.0,2.0
+P21,42,32,4.0,Apathy/Detachment,3.0,2.0
+P21,43,19,4.0,Heightened Arousal/Anxiety,6.0,2.0
+P21,44,20,5.0,Apathy/Detachment,3.0,2.0
+P21,45,15,3.0,Heightened Arousal/Anxiety,3.0,2.0
+P21,46,24,3.0,Heightened Arousal/Anxiety,3.0,2.0
+P21,47,10,5.0,Apathy/Detachment,2.0,2.0
+P21,48,25,4.0,Flow (Deep Engagement),7.0,2.0
+P22,1,21,1.0,Balanced/Normal,7.0,3.0
+P22,2,2,1.0,Balanced/Normal,7.0,4.0
+P22,3,35,1.0,Flow (Deep Engagement),9.0,1.0
+P22,4,14,1.0,Flow (Deep Engagement),7.0,2.0
+P22,5,38,2.0,Flow (Deep Engagement),6.0,4.0
+P22,6,45,1.0,Balanced/Normal,8.0,2.0
+P22,7,8,1.0,Flow (Deep Engagement),8.0,4.0
+P22,8,6,1.0,Flow (Deep Engagement),7.0,2.0
+P22,9,23,1.0,Balanced/Normal,7.0,2.0
+P22,10,7,1.0,Flow (Deep Engagement),8.0,4.0
+P22,11,33,1.0,Balanced/Normal,8.0,2.0
+P22,12,29,2.0,Flow (Deep Engagement),7.0,6.0
+P22,13,44,1.0,Flow (Deep Engagement),8.0,6.0
+P22,14,13,1.0,Balanced/Normal,8.0,3.0
+P22,15,11,1.0,Flow (Deep Engagement),9.0,2.0
+P22,16,42,1.0,Balanced/Normal,7.0,2.0
+P22,17,37,2.0,Balanced/Normal,7.0,2.0
+P22,18,17,1.0,Flow (Deep Engagement),9.0,1.0
+P22,19,18,1.0,Flow (Deep Engagement),8.0,5.0
+P22,20,27,1.0,Flow (Deep Engagement),8.0,6.0
+P22,21,36,1.0,Balanced/Normal,7.0,2.0
+P22,22,31,1.0,Flow (Deep Engagement),8.0,7.0
+P22,23,1,4.0,Flow (Deep Engagement),7.0,3.0
+P22,24,28,2.0,Balanced/Normal,6.0,3.0
+P22,25,34,7.0,Heightened Arousal/Anxiety,1.0,8.0
+P22,26,5,5.0,Apathy/Detachment,3.0,6.0
+P22,27,9,6.0,Apathy/Detachment,1.0,4.0
+P22,28,4,6.0,Heightened Arousal/Anxiety,1.0,8.0
+P22,29,48,5.0,Apathy/Detachment,2.0,3.0
+P22,30,16,5.0,Heightened Arousal/Anxiety,3.0,6.0
+P22,31,40,4.0,Heightened Arousal/Anxiety,3.0,6.0
+P22,32,12,4.0,Heightened Arousal/Anxiety,4.0,5.0
+P22,33,46,4.0,Heightened Arousal/Anxiety,3.0,7.0
+P22,34,39,4.0,Heightened Arousal/Anxiety,4.0,6.0
+P22,35,30,5.0,Heightened Arousal/Anxiety,4.0,6.0
+P22,36,43,3.0,Balanced/Normal,5.0,4.0
+P22,37,41,5.0,Heightened Arousal/Anxiety,3.0,6.0
+P22,38,47,6.0,Heightened Arousal/Anxiety,2.0,7.0
+P22,39,26,6.0,Apathy/Detachment,2.0,4.0
+P22,40,3,5.0,Heightened Arousal/Anxiety,2.0,7.0
+P22,41,22,6.0,Heightened Arousal/Anxiety,3.0,8.0
+P22,42,32,5.0,Heightened Arousal/Anxiety,2.0,7.0
+P22,43,19,6.0,Heightened Arousal/Anxiety,2.0,8.0
+P22,44,20,7.0,Heightened Arousal/Anxiety,1.0,9.0
+P22,45,15,5.0,Heightened Arousal/Anxiety,3.0,7.0
+P22,46,24,3.0,Heightened Arousal/Anxiety,4.0,4.0
+P22,47,10,5.0,Apathy/Detachment,4.0,4.0
+P22,48,25,5.0,Heightened Arousal/Anxiety,2.0,7.0
+P23,1,21,1.0,Balanced/Normal,6.0,4.0
+P23,2,2,1.0,Balanced/Normal,7.0,1.0
+P23,3,35,1.0,Balanced/Normal,5.0,1.0
+P23,4,14,1.0,Balanced/Normal,6.0,3.0
+P23,5,38,1.0,Balanced/Normal,5.0,2.0
+P23,6,45,1.0,Balanced/Normal,5.0,3.0
+P23,7,8,1.0,Balanced/Normal,5.0,5.0
+P23,8,6,1.0,Balanced/Normal,6.0,5.0
+P23,9,23,1.0,Balanced/Normal,5.0,3.0
+P23,10,7,1.0,Balanced/Normal,4.0,4.0
+P23,11,33,1.0,Balanced/Normal,5.0,3.0
+P23,12,29,4.0,Heightened Arousal/Anxiety,5.0,3.0
+P23,13,44,1.0,Balanced/Normal,5.0,3.0
+P23,14,13,1.0,Balanced/Normal,7.0,2.0
+P23,15,11,1.0,Balanced/Normal,6.0,1.0
+P23,16,42,1.0,Balanced/Normal,5.0,3.0
+P23,17,37,1.0,Balanced/Normal,5.0,1.0
+P23,18,17,1.0,Balanced/Normal,5.0,5.0
+P23,19,18,1.0,Balanced/Normal,5.0,2.0
+P23,20,27,1.0,Balanced/Normal,5.0,3.0
+P23,21,36,1.0,Balanced/Normal,5.0,3.0
+P23,22,31,1.0,Balanced/Normal,5.0,3.0
+P23,23,1,1.0,Apathy/Detachment,7.0,1.0
+P23,24,28,1.0,Balanced/Normal,5.0,5.0
+P23,25,34,7.0,Apathy/Detachment,1.0,9.0
+P23,26,5,7.0,Balanced/Normal,1.0,4.0
+P23,27,9,7.0,Heightened Arousal/Anxiety,1.0,6.0
+P23,28,4,7.0,Heightened Arousal/Anxiety,3.0,5.0
+P23,29,48,7.0,Apathy/Detachment,1.0,6.0
+P23,30,16,7.0,Flow (Deep Engagement),1.0,4.0
+P23,31,40,5.0,Flow (Deep Engagement),3.0,4.0
+P23,32,12,7.0,Flow (Deep Engagement),1.0,3.0
+P23,33,46,5.0,Heightened Arousal/Anxiety,4.0,3.0
+P23,34,39,5.0,Heightened Arousal/Anxiety,3.0,4.0
+P23,35,30,1.0,Balanced/Normal,5.0,4.0
+P23,36,43,3.0,Heightened Arousal/Anxiety,3.0,3.0
+P23,37,41,2.0,Balanced/Normal,3.0,3.0
+P23,38,47,7.0,Heightened Arousal/Anxiety,1.0,9.0
+P23,39,26,6.0,Apathy/Detachment,3.0,3.0
+P23,40,3,5.0,Flow (Deep Engagement),5.0,4.0
+P23,41,22,6.0,Heightened Arousal/Anxiety,2.0,4.0
+P23,42,32,7.0,Heightened Arousal/Anxiety,1.0,4.0
+P23,43,19,6.0,Heightened Arousal/Anxiety,3.0,4.0
+P23,44,20,7.0,Heightened Arousal/Anxiety,1.0,7.0
+P23,45,15,7.0,Heightened Arousal/Anxiety,4.0,2.0
+P23,46,24,5.0,Heightened Arousal/Anxiety,3.0,3.0
+P23,47,10,7.0,Apathy/Detachment,1.0,5.0
+P23,48,25,7.0,Heightened Arousal/Anxiety,1.0,3.0
+P24,1,21,4.0,Heightened Arousal/Anxiety,7.0,7.0
+P24,2,2,6.0,Balanced/Normal,7.0,6.0
+P24,3,35,5.0,Heightened Arousal/Anxiety,7.0,7.0
+P24,4,14,6.0,Balanced/Normal,7.0,7.0
+P24,5,38,5.0,Heightened Arousal/Anxiety,7.0,7.0
+P24,6,45,6.0,Heightened Arousal/Anxiety,7.0,7.0
+P24,7,8,6.0,Heightened Arousal/Anxiety,7.0,7.0
+P24,8,6,5.0,Heightened Arousal/Anxiety,7.0,7.0
+P24,9,23,5.0,Flow (Deep Engagement),7.0,7.0
+P24,10,7,6.0,Balanced/Normal,7.0,7.0
+P24,11,33,5.0,Heightened Arousal/Anxiety,7.0,7.0
+P24,12,29,5.0,Apathy/Detachment,7.0,7.0
+P24,13,44,5.0,Heightened Arousal/Anxiety,7.0,7.0
+P24,14,13,5.0,Heightened Arousal/Anxiety,7.0,7.0
+P24,15,11,5.0,Flow (Deep Engagement),7.0,7.0
+P24,16,42,5.0,Heightened Arousal/Anxiety,7.0,7.0
+P24,17,37,5.0,Heightened Arousal/Anxiety,7.0,7.0
+P24,18,17,6.0,Heightened Arousal/Anxiety,7.0,7.0
+P24,19,18,5.0,Heightened Arousal/Anxiety,7.0,7.0
+P24,20,27,5.0,Heightened Arousal/Anxiety,7.0,7.0
+P24,21,36,5.0,Heightened Arousal/Anxiety,7.0,7.0
+P24,22,31,5.0,Heightened Arousal/Anxiety,7.0,7.0
+P24,23,1,5.0,Flow (Deep Engagement),7.0,4.0
+P24,24,28,5.0,Balanced/Normal,7.0,7.0
+P24,25,34,7.0,Apathy/Detachment,7.0,7.0
+P24,26,5,4.0,Flow (Deep Engagement),7.0,7.0
+P24,27,9,6.0,Apathy/Detachment,7.0,7.0
+P24,28,4,3.0,Apathy/Detachment,7.0,7.0
+P24,29,48,7.0,Apathy/Detachment,7.0,7.0
+P24,30,16,6.0,Apathy/Detachment,7.0,7.0
+P24,31,40,6.0,Heightened Arousal/Anxiety,7.0,7.0
+P24,32,12,5.0,Heightened Arousal/Anxiety,7.0,7.0
+P24,33,46,6.0,Heightened Arousal/Anxiety,7.0,7.0
+P24,34,39,5.0,Balanced/Normal,7.0,7.0
+P24,35,30,5.0,Flow (Deep Engagement),7.0,7.0
+P24,36,43,7.0,Apathy/Detachment,7.0,7.0
+P24,37,41,5.0,Heightened Arousal/Anxiety,7.0,7.0
+P24,38,47,7.0,Apathy/Detachment,7.0,7.0
+P24,39,26,5.0,Balanced/Normal,7.0,7.0
+P24,40,3,6.0,Balanced/Normal,7.0,5.0
+P24,41,22,7.0,Apathy/Detachment,7.0,7.0
+P24,42,32,6.0,Apathy/Detachment,7.0,7.0
+P24,43,19,6.0,Apathy/Detachment,7.0,7.0
+P24,44,20,7.0,Flow (Deep Engagement),7.0,7.0
+P24,45,15,6.0,Apathy/Detachment,7.0,7.0
+P24,46,24,5.0,Apathy/Detachment,7.0,7.0
+P24,47,10,6.0,Flow (Deep Engagement),7.0,7.0
+P24,48,25,5.0,Apathy/Detachment,7.0,7.0
+P25,1,21,2.0,Heightened Arousal/Anxiety,9.0,3.0
+P25,2,2,5.0,Balanced/Normal,9.0,1.0
+P25,3,35,,,,
+P25,4,14,1.0,Balanced/Normal,9.0,1.0
+P25,5,38,,,,
+P25,6,45,,,,
+P25,7,8,1.0,Balanced/Normal,9.0,1.0
+P25,8,6,3.0,Balanced/Normal,9.0,1.0
+P25,9,23,1.0,Balanced/Normal,9.0,1.0
+P25,10,7,3.0,Balanced/Normal,9.0,1.0
+P25,11,33,,,,
+P25,12,29,5.0,Flow (Deep Engagement),7.0,5.0
+P25,13,44,,,,
+P25,14,13,1.0,Balanced/Normal,9.0,1.0
+P25,15,11,1.0,Balanced/Normal,9.0,1.0
+P25,16,42,,,,
+P25,17,37,,,,
+P25,18,17,1.0,Balanced/Normal,9.0,1.0
+P25,19,18,1.0,Balanced/Normal,9.0,1.0
+P25,20,27,1.0,Balanced/Normal,9.0,1.0
+P25,21,36,,,,
+P25,22,31,3.0,Heightened Arousal/Anxiety,7.0,3.0
+P25,23,1,6.0,Balanced/Normal,6.0,1.0
+P25,24,28,1.0,Balanced/Normal,9.0,1.0
+P25,25,34,,,,
+P25,26,5,7.0,Apathy/Detachment,1.0,9.0
+P25,27,9,7.0,Apathy/Detachment,1.0,9.0
+P25,28,4,7.0,Apathy/Detachment,1.0,9.0
+P25,29,48,,,,
+P25,30,16,7.0,Heightened Arousal/Anxiety,1.0,9.0
+P25,31,40,,,,
+P25,32,12,7.0,Heightened Arousal/Anxiety,1.0,9.0
+P25,33,46,,,,
+P25,34,39,,,,
+P25,35,30,7.0,Apathy/Detachment,1.0,9.0
+P25,36,43,,,,
+P25,37,41,,,,
+P25,38,47,,,,
+P25,39,26,7.0,Apathy/Detachment,1.0,9.0
+P25,40,3,7.0,Heightened Arousal/Anxiety,1.0,9.0
+P25,41,22,6.0,Flow (Deep Engagement),1.0,9.0
+P25,42,32,,,,
+P25,43,19,7.0,Heightened Arousal/Anxiety,1.0,9.0
+P25,44,20,7.0,Heightened Arousal/Anxiety,1.0,9.0
+P25,45,15,7.0,Heightened Arousal/Anxiety,1.0,7.0
+P25,46,24,7.0,Flow (Deep Engagement),1.0,5.0
+P25,47,10,7.0,Apathy/Detachment,1.0,9.0
+P25,48,25,6.0,Flow (Deep Engagement),5.0,5.0
+P26,1,21,1.0,Balanced/Normal,7.0,2.0
+P26,2,2,3.0,Apathy/Detachment,7.0,2.0
+P26,3,35,1.0,Balanced/Normal,7.0,2.0
+P26,4,14,1.0,Balanced/Normal,7.0,2.0
+P26,5,38,2.0,Balanced/Normal,7.0,2.0
+P26,6,45,1.0,Balanced/Normal,7.0,1.0
+P26,7,8,1.0,Balanced/Normal,7.0,2.0
+P26,8,6,2.0,Balanced/Normal,7.0,2.0
+P26,9,23,1.0,Balanced/Normal,7.0,2.0
+P26,10,7,2.0,Balanced/Normal,7.0,2.0
+P26,11,33,1.0,Balanced/Normal,7.0,2.0
+P26,12,29,1.0,Heightened Arousal/Anxiety,7.0,2.0
+P26,13,44,1.0,Balanced/Normal,7.0,2.0
+P26,14,13,1.0,Balanced/Normal,7.0,2.0
+P26,15,11,1.0,Balanced/Normal,7.0,2.0
+P26,16,42,1.0,Balanced/Normal,7.0,2.0
+P26,17,37,1.0,Balanced/Normal,7.0,2.0
+P26,18,17,1.0,Balanced/Normal,7.0,2.0
+P26,19,18,1.0,Balanced/Normal,7.0,2.0
+P26,20,27,1.0,Balanced/Normal,7.0,2.0
+P26,21,36,1.0,Balanced/Normal,7.0,2.0
+P26,22,31,2.0,Balanced/Normal,7.0,2.0
+P26,23,1,1.0,Balanced/Normal,7.0,2.0
+P26,24,28,1.0,Balanced/Normal,7.0,2.0
+P26,25,34,5.0,Heightened Arousal/Anxiety,7.0,2.0
+P26,26,5,5.0,Heightened Arousal/Anxiety,7.0,2.0
+P26,27,9,4.0,Heightened Arousal/Anxiety,7.0,2.0
+P26,28,4,5.0,Heightened Arousal/Anxiety,7.0,2.0
+P26,29,48,4.0,Heightened Arousal/Anxiety,7.0,2.0
+P26,30,16,4.0,Heightened Arousal/Anxiety,7.0,2.0
+P26,31,40,3.0,Heightened Arousal/Anxiety,7.0,2.0
+P26,32,12,5.0,Heightened Arousal/Anxiety,7.0,2.0
+P26,33,46,4.0,Heightened Arousal/Anxiety,7.0,2.0
+P26,34,39,4.0,Heightened Arousal/Anxiety,7.0,2.0
+P26,35,30,4.0,Heightened Arousal/Anxiety,7.0,2.0
+P26,36,43,3.0,Heightened Arousal/Anxiety,7.0,2.0
+P26,37,41,2.0,Heightened Arousal/Anxiety,7.0,2.0
+P26,38,47,4.0,Heightened Arousal/Anxiety,7.0,2.0
+P26,39,26,3.0,Apathy/Detachment,7.0,2.0
+P26,40,3,4.0,Heightened Arousal/Anxiety,7.0,2.0
+P26,41,22,5.0,Heightened Arousal/Anxiety,7.0,2.0
+P26,42,32,3.0,Heightened Arousal/Anxiety,7.0,2.0
+P26,43,19,4.0,Heightened Arousal/Anxiety,7.0,2.0
+P26,44,20,5.0,Heightened Arousal/Anxiety,7.0,2.0
+P26,45,15,3.0,Heightened Arousal/Anxiety,7.0,2.0
+P26,46,24,3.0,Heightened Arousal/Anxiety,7.0,2.0
+P26,47,10,5.0,Heightened Arousal/Anxiety,7.0,2.0
+P26,48,25,2.0,Heightened Arousal/Anxiety,7.0,2.0
+P27,1,21,5.0,Balanced/Normal,9.0,1.0
+P27,2,2,7.0,Balanced/Normal,9.0,8.0
+P27,3,35,1.0,Balanced/Normal,9.0,1.0
+P27,4,14,2.0,Balanced/Normal,8.0,1.0
+P27,5,38,1.0,Balanced/Normal,5.0,1.0
+P27,6,45,1.0,Balanced/Normal,8.0,1.0
+P27,7,8,7.0,Balanced/Normal,9.0,1.0
+P27,8,6,6.0,Balanced/Normal,9.0,1.0
+P27,9,23,2.0,Balanced/Normal,8.0,1.0
+P27,10,7,3.0,Balanced/Normal,2.0,1.0
+P27,11,33,1.0,Balanced/Normal,8.0,1.0
+P27,12,29,2.0,Balanced/Normal,8.0,1.0
+P27,13,44,1.0,Balanced/Normal,8.0,1.0
+P27,14,13,2.0,Balanced/Normal,9.0,1.0
+P27,15,11,2.0,Balanced/Normal,8.0,1.0
+P27,16,42,1.0,Balanced/Normal,8.0,1.0
+P27,17,37,2.0,Balanced/Normal,9.0,1.0
+P27,18,17,2.0,Balanced/Normal,9.0,1.0
+P27,19,18,2.0,Balanced/Normal,9.0,1.0
+P27,20,27,2.0,Balanced/Normal,8.0,1.0
+P27,21,36,2.0,Balanced/Normal,8.0,1.0
+P27,22,31,1.0,Balanced/Normal,3.0,1.0
+P27,23,1,7.0,Heightened Arousal/Anxiety,6.0,6.0
+P27,24,28,1.0,Balanced/Normal,8.0,1.0
+P27,25,34,7.0,Flow (Deep Engagement),2.0,9.0
+P27,26,5,7.0,Apathy/Detachment,1.0,8.0
+P27,27,9,7.0,Apathy/Detachment,2.0,8.0
+P27,28,4,7.0,Heightened Arousal/Anxiety,1.0,2.0
+P27,29,48,7.0,Apathy/Detachment,1.0,9.0
+P27,30,16,7.0,Heightened Arousal/Anxiety,1.0,9.0
+P27,31,40,7.0,Heightened Arousal/Anxiety,1.0,9.0
+P27,32,12,7.0,Heightened Arousal/Anxiety,1.0,9.0
+P27,33,46,7.0,Heightened Arousal/Anxiety,1.0,9.0
+P27,34,39,6.0,Heightened Arousal/Anxiety,1.0,9.0
+P27,35,30,7.0,Heightened Arousal/Anxiety,1.0,9.0
+P27,36,43,2.0,Apathy/Detachment,5.0,3.0
+P27,37,41,4.0,Flow (Deep Engagement),5.0,8.0
+P27,38,47,7.0,Flow (Deep Engagement),1.0,9.0
+P27,39,26,3.0,Apathy/Detachment,5.0,2.0
+P27,40,3,7.0,Apathy/Detachment,1.0,6.0
+P27,41,22,7.0,Heightened Arousal/Anxiety,1.0,8.0
+P27,42,32,6.0,Flow (Deep Engagement),3.0,3.0
+P27,43,19,6.0,Heightened Arousal/Anxiety,3.0,3.0
+P27,44,20,7.0,Heightened Arousal/Anxiety,1.0,9.0
+P27,45,15,5.0,Heightened Arousal/Anxiety,3.0,3.0
+P27,46,24,4.0,Heightened Arousal/Anxiety,6.0,3.0
+P27,47,10,6.0,Apathy/Detachment,2.0,2.0
+P27,48,25,6.0,Flow (Deep Engagement),6.0,4.0
+P28,1,21,3.0,Heightened Arousal/Anxiety,4.0,4.0
+P28,2,2,2.0,Balanced/Normal,6.0,4.0
+P28,3,35,1.0,Balanced/Normal,4.0,3.0
+P28,4,14,1.0,Balanced/Normal,8.0,3.0
+P28,5,38,1.0,Balanced/Normal,7.0,3.0
+P28,6,45,1.0,Balanced/Normal,6.0,4.0
+P28,7,8,1.0,Balanced/Normal,5.0,5.0
+P28,8,6,1.0,Balanced/Normal,8.0,5.0
+P28,9,23,1.0,Balanced/Normal,7.0,2.0
+P28,10,7,1.0,Balanced/Normal,8.0,3.0
+P28,11,33,1.0,Balanced/Normal,6.0,3.0
+P28,12,29,6.0,Heightened Arousal/Anxiety,4.0,4.0
+P28,13,44,1.0,Balanced/Normal,6.0,4.0
+P28,14,13,1.0,Balanced/Normal,8.0,4.0
+P28,15,11,1.0,Balanced/Normal,8.0,5.0
+P28,16,42,1.0,Balanced/Normal,6.0,3.0
+P28,17,37,1.0,Balanced/Normal,8.0,2.0
+P28,18,17,3.0,Balanced/Normal,6.0,4.0
+P28,19,18,1.0,Balanced/Normal,6.0,4.0
+P28,20,27,1.0,Balanced/Normal,7.0,4.0
+P28,21,36,1.0,Balanced/Normal,5.0,3.0
+P28,22,31,1.0,Balanced/Normal,4.0,3.0
+P28,23,1,3.0,Flow (Deep Engagement),6.0,8.0
+P28,24,28,1.0,Balanced/Normal,6.0,3.0
+P28,25,34,7.0,Heightened Arousal/Anxiety,1.0,9.0
+P28,26,5,7.0,Heightened Arousal/Anxiety,4.0,8.0
+P28,27,9,6.0,Heightened Arousal/Anxiety,3.0,8.0
+P28,28,4,7.0,Heightened Arousal/Anxiety,3.0,8.0
+P28,29,48,6.0,Heightened Arousal/Anxiety,4.0,6.0
+P28,30,16,7.0,Heightened Arousal/Anxiety,1.0,7.0
+P28,31,40,5.0,Heightened Arousal/Anxiety,2.0,6.0
+P28,32,12,7.0,Heightened Arousal/Anxiety,2.0,8.0
+P28,33,46,6.0,Heightened Arousal/Anxiety,2.0,5.0
+P28,34,39,6.0,Heightened Arousal/Anxiety,3.0,7.0
+P28,35,30,7.0,Heightened Arousal/Anxiety,2.0,4.0
+P28,36,43,5.0,Heightened Arousal/Anxiety,2.0,6.0
+P28,37,41,6.0,Heightened Arousal/Anxiety,3.0,7.0
+P28,38,47,7.0,Heightened Arousal/Anxiety,3.0,7.0
+P28,39,26,6.0,Heightened Arousal/Anxiety,4.0,4.0
+P28,40,3,7.0,Heightened Arousal/Anxiety,4.0,6.0
+P28,41,22,6.0,Heightened Arousal/Anxiety,2.0,4.0
+P28,42,32,6.0,Heightened Arousal/Anxiety,2.0,7.0
+P28,43,19,5.0,Heightened Arousal/Anxiety,5.0,4.0
+P28,44,20,7.0,Heightened Arousal/Anxiety,2.0,9.0
+P28,45,15,6.0,Heightened Arousal/Anxiety,2.0,8.0
+P28,46,24,5.0,Heightened Arousal/Anxiety,5.0,5.0
+P28,47,10,6.0,Heightened Arousal/Anxiety,3.0,8.0
+P28,48,25,6.0,Heightened Arousal/Anxiety,4.0,5.0
+P29,1,21,1.0,Balanced/Normal,8.0,1.0
+P29,2,2,1.0,Balanced/Normal,8.0,2.0
+P29,3,35,1.0,Balanced/Normal,8.0,1.0
+P29,4,14,1.0,Balanced/Normal,8.0,1.0
+P29,5,38,1.0,Flow (Deep Engagement),8.0,1.0
+P29,6,45,1.0,Balanced/Normal,9.0,2.0
+P29,7,8,2.0,Balanced/Normal,8.0,8.0
+P29,8,6,1.0,Balanced/Normal,8.0,8.0
+P29,9,23,1.0,Flow (Deep Engagement),8.0,1.0
+P29,10,7,1.0,Flow (Deep Engagement),8.0,1.0
+P29,11,33,1.0,Balanced/Normal,7.0,2.0
+P29,12,29,3.0,Balanced/Normal,6.0,2.0
+P29,13,44,1.0,Balanced/Normal,9.0,8.0
+P29,14,13,1.0,Balanced/Normal,9.0,8.0
+P29,15,11,1.0,Flow (Deep Engagement),8.0,1.0
+P29,16,42,1.0,Balanced/Normal,8.0,1.0
+P29,17,37,1.0,Balanced/Normal,9.0,1.0
+P29,18,17,1.0,Balanced/Normal,9.0,1.0
+P29,19,18,1.0,Balanced/Normal,9.0,8.0
+P29,20,27,1.0,Balanced/Normal,8.0,1.0
+P29,21,36,1.0,Balanced/Normal,9.0,1.0
+P29,22,31,1.0,Flow (Deep Engagement),9.0,8.0
+P29,23,1,6.0,Balanced/Normal,7.0,2.0
+P29,24,28,1.0,Flow (Deep Engagement),8.0,1.0
+P29,25,34,7.0,Heightened Arousal/Anxiety,1.0,9.0
+P29,26,5,7.0,Heightened Arousal/Anxiety,1.0,9.0
+P29,27,9,6.0,Heightened Arousal/Anxiety,3.0,8.0
+P29,28,4,7.0,Heightened Arousal/Anxiety,1.0,8.0
+P29,29,48,6.0,Flow (Deep Engagement),2.0,8.0
+P29,30,16,7.0,Heightened Arousal/Anxiety,1.0,9.0
+P29,31,40,7.0,Heightened Arousal/Anxiety,1.0,9.0
+P29,32,12,7.0,Heightened Arousal/Anxiety,1.0,9.0
+P29,33,46,7.0,Heightened Arousal/Anxiety,1.0,8.0
+P29,34,39,6.0,Heightened Arousal/Anxiety,2.0,8.0
+P29,35,30,6.0,Apathy/Detachment,1.0,9.0
+P29,36,43,5.0,Flow (Deep Engagement),6.0,3.0
+P29,37,41,6.0,Flow (Deep Engagement),3.0,7.0
+P29,38,47,7.0,Heightened Arousal/Anxiety,1.0,9.0
+P29,39,26,5.0,Flow (Deep Engagement),4.0,5.0
+P29,40,3,6.0,Flow (Deep Engagement),2.0,7.0
+P29,41,22,7.0,Heightened Arousal/Anxiety,1.0,9.0
+P29,42,32,6.0,Heightened Arousal/Anxiety,2.0,8.0
+P29,43,19,7.0,Heightened Arousal/Anxiety,1.0,8.0
+P29,44,20,7.0,Heightened Arousal/Anxiety,1.0,9.0
+P29,45,15,7.0,Heightened Arousal/Anxiety,1.0,8.0
+P29,46,24,5.0,Flow (Deep Engagement),5.0,5.0
+P29,47,10,7.0,Heightened Arousal/Anxiety,2.0,8.0
+P29,48,25,7.0,Heightened Arousal/Anxiety,1.0,8.0
+P30,1,21,5.0,Balanced/Normal,8.0,4.0
+P30,2,2,5.0,Flow (Deep Engagement),7.0,1.0
+P30,3,35,5.0,Balanced/Normal,7.0,4.0
+P30,4,14,4.0,Flow (Deep Engagement),7.0,4.0
+P30,5,38,5.0,Balanced/Normal,7.0,4.0
+P30,6,45,5.0,Balanced/Normal,7.0,4.0
+P30,7,8,5.0,Flow (Deep Engagement),8.0,1.0
+P30,8,6,5.0,Flow (Deep Engagement),8.0,4.0
+P30,9,23,5.0,Balanced/Normal,8.0,4.0
+P30,10,7,5.0,Heightened Arousal/Anxiety,8.0,4.0
+P30,11,33,5.0,Balanced/Normal,7.0,4.0
+P30,12,29,5.0,Balanced/Normal,7.0,4.0
+P30,13,44,5.0,Balanced/Normal,7.0,4.0
+P30,14,13,5.0,Flow (Deep Engagement),8.0,4.0
+P30,15,11,3.0,Heightened Arousal/Anxiety,7.0,1.0
+P30,16,42,5.0,Balanced/Normal,7.0,4.0
+P30,17,37,5.0,Balanced/Normal,7.0,4.0
+P30,18,17,5.0,Balanced/Normal,8.0,4.0
+P30,19,18,5.0,Heightened Arousal/Anxiety,8.0,4.0
+P30,20,27,4.0,Balanced/Normal,7.0,4.0
+P30,21,36,5.0,Balanced/Normal,7.0,4.0
+P30,22,31,5.0,Balanced/Normal,7.0,4.0
+P30,23,1,4.0,Balanced/Normal,7.0,1.0
+P30,24,28,5.0,Balanced/Normal,8.0,4.0
+P30,25,34,6.0,Flow (Deep Engagement),1.0,4.0
+P30,26,5,7.0,Apathy/Detachment,1.0,4.0
+P30,27,9,6.0,Apathy/Detachment,1.0,4.0
+P30,28,4,7.0,Apathy/Detachment,2.0,4.0
+P30,29,48,6.0,Flow (Deep Engagement),3.0,4.0
+P30,30,16,6.0,Heightened Arousal/Anxiety,1.0,4.0
+P30,31,40,6.0,Flow (Deep Engagement),1.0,4.0
+P30,32,12,6.0,Flow (Deep Engagement),1.0,4.0
+P30,33,46,6.0,Heightened Arousal/Anxiety,3.0,4.0
+P30,34,39,6.0,Heightened Arousal/Anxiety,7.0,4.0
+P30,35,30,6.0,Flow (Deep Engagement),1.0,4.0
+P30,36,43,5.0,Balanced/Normal,7.0,4.0
+P30,37,41,6.0,Flow (Deep Engagement),4.0,4.0
+P30,38,47,6.0,Flow (Deep Engagement),1.0,4.0
+P30,39,26,6.0,Flow (Deep Engagement),1.0,4.0
+P30,40,3,6.0,Heightened Arousal/Anxiety,2.0,2.0
+P30,41,22,6.0,Apathy/Detachment,1.0,4.0
+P30,42,32,6.0,Flow (Deep Engagement),1.0,4.0
+P30,43,19,6.0,Flow (Deep Engagement),3.0,4.0
+P30,44,20,7.0,Apathy/Detachment,1.0,8.0
+P30,45,15,6.0,Heightened Arousal/Anxiety,1.0,4.0
+P30,46,24,6.0,Apathy/Detachment,2.0,4.0
+P30,47,10,6.0,Apathy/Detachment,1.0,4.0
+P30,48,25,6.0,Apathy/Detachment,2.0,4.0
+P31,1,21,5.0,Heightened Arousal/Anxiety,7.0,6.0
+P31,2,2,1.0,Balanced/Normal,8.0,7.0
+P31,3,35,5.0,Heightened Arousal/Anxiety,7.0,6.0
+P31,4,14,1.0,Balanced/Normal,9.0,3.0
+P31,5,38,4.0,Heightened Arousal/Anxiety,7.0,6.0
+P31,6,45,5.0,Heightened Arousal/Anxiety,7.0,8.0
+P31,7,8,1.0,Balanced/Normal,9.0,7.0
+P31,8,6,1.0,Balanced/Normal,7.0,8.0
+P31,9,23,5.0,Balanced/Normal,7.0,6.0
+P31,10,7,1.0,Balanced/Normal,7.0,6.0
+P31,11,33,5.0,Balanced/Normal,6.0,7.0
+P31,12,29,2.0,Balanced/Normal,7.0,6.0
+P31,13,44,5.0,Heightened Arousal/Anxiety,7.0,8.0
+P31,14,13,1.0,Balanced/Normal,7.0,6.0
+P31,15,11,1.0,Balanced/Normal,8.0,3.0
+P31,16,42,4.0,Heightened Arousal/Anxiety,7.0,7.0
+P31,17,37,5.0,Balanced/Normal,7.0,8.0
+P31,18,17,1.0,Balanced/Normal,8.0,3.0
+P31,19,18,5.0,Heightened Arousal/Anxiety,7.0,8.0
+P31,20,27,4.0,Balanced/Normal,4.0,5.0
+P31,21,36,5.0,Heightened Arousal/Anxiety,7.0,8.0
+P31,22,31,7.0,Balanced/Normal,7.0,6.0
+P31,23,1,1.0,Flow (Deep Engagement),7.0,2.0
+P31,24,28,4.0,Balanced/Normal,6.0,5.0
+P31,25,34,6.0,Heightened Arousal/Anxiety,6.0,7.0
+P31,26,5,7.0,Heightened Arousal/Anxiety,7.0,6.0
+P31,27,9,7.0,Heightened Arousal/Anxiety,2.0,7.0
+P31,28,4,6.0,Heightened Arousal/Anxiety,7.0,7.0
+P31,29,48,5.0,Balanced/Normal,7.0,8.0
+P31,30,16,7.0,Heightened Arousal/Anxiety,2.0,7.0
+P31,31,40,5.0,Balanced/Normal,5.0,7.0
+P31,32,12,7.0,Heightened Arousal/Anxiety,2.0,7.0
+P31,33,46,5.0,Balanced/Normal,8.0,7.0
+P31,34,39,5.0,Balanced/Normal,7.0,6.0
+P31,35,30,3.0,Heightened Arousal/Anxiety,7.0,6.0
+P31,36,43,5.0,Balanced/Normal,7.0,8.0
+P31,37,41,5.0,Balanced/Normal,6.0,7.0
+P31,38,47,5.0,Balanced/Normal,7.0,8.0
+P31,39,26,4.0,Balanced/Normal,6.0,5.0
+P31,40,3,6.0,Heightened Arousal/Anxiety,7.0,7.0
+P31,41,22,5.0,Balanced/Normal,7.0,6.0
+P31,42,32,6.0,Heightened Arousal/Anxiety,7.0,6.0
+P31,43,19,1.0,Balanced/Normal,8.0,4.0
+P31,44,20,5.0,Balanced/Normal,7.0,6.0
+P31,45,15,4.0,Heightened Arousal/Anxiety,3.0,6.0
+P31,46,24,5.0,Balanced/Normal,7.0,6.0
+P31,47,10,5.0,Apathy/Detachment,3.0,4.0
+P31,48,25,5.0,Balanced/Normal,7.0,6.0
+P32,1,21,2.0,Flow (Deep Engagement),5.0,2.0
+P32,2,2,1.0,Flow (Deep Engagement),9.0,4.0
+P32,3,35,1.0,Flow (Deep Engagement),7.0,3.0
+P32,4,14,2.0,Flow (Deep Engagement),7.0,2.0
+P32,5,38,1.0,Flow (Deep Engagement),6.0,2.0
+P32,6,45,1.0,Balanced/Normal,8.0,1.0
+P32,7,8,2.0,Balanced/Normal,6.0,3.0
+P32,8,6,1.0,Balanced/Normal,6.0,3.0
+P32,9,23,1.0,Balanced/Normal,5.0,2.0
+P32,10,7,2.0,Flow (Deep Engagement),4.0,1.0
+P32,11,33,1.0,Balanced/Normal,6.0,2.0
+P32,12,29,2.0,Flow (Deep Engagement),4.0,1.0
+P32,13,44,1.0,Flow (Deep Engagement),8.0,5.0
+P32,14,13,1.0,Balanced/Normal,7.0,2.0
+P32,15,11,1.0,Balanced/Normal,6.0,2.0
+P32,16,42,1.0,Flow (Deep Engagement),7.0,2.0
+P32,17,37,2.0,Flow (Deep Engagement),6.0,2.0
+P32,18,17,1.0,Balanced/Normal,9.0,2.0
+P32,19,18,2.0,Balanced/Normal,6.0,2.0
+P32,20,27,2.0,Flow (Deep Engagement),6.0,2.0
+P32,21,36,1.0,Balanced/Normal,4.0,2.0
+P32,22,31,2.0,Flow (Deep Engagement),7.0,3.0
+P32,23,1,5.0,Balanced/Normal,7.0,3.0
+P32,24,28,1.0,Balanced/Normal,7.0,2.0
+P32,25,34,7.0,Apathy/Detachment,1.0,1.0
+P32,26,5,7.0,Apathy/Detachment,1.0,6.0
+P32,27,9,7.0,Apathy/Detachment,2.0,2.0
+P32,28,4,7.0,Apathy/Detachment,1.0,8.0
+P32,29,48,7.0,Flow (Deep Engagement),1.0,2.0
+P32,30,16,7.0,Heightened Arousal/Anxiety,1.0,5.0
+P32,31,40,1.0,Balanced/Normal,5.0,4.0
+P32,32,12,5.0,Heightened Arousal/Anxiety,4.0,2.0
+P32,33,46,7.0,Heightened Arousal/Anxiety,1.0,7.0
+P32,34,39,6.0,Heightened Arousal/Anxiety,4.0,5.0
+P32,35,30,7.0,Heightened Arousal/Anxiety,4.0,6.0
+P32,36,43,6.0,Heightened Arousal/Anxiety,3.0,2.0
+P32,37,41,5.0,Flow (Deep Engagement),4.0,2.0
+P32,38,47,7.0,Apathy/Detachment,1.0,7.0
+P32,39,26,7.0,Flow (Deep Engagement),1.0,1.0
+P32,40,3,7.0,Apathy/Detachment,1.0,7.0
+P32,41,22,7.0,Heightened Arousal/Anxiety,1.0,5.0
+P32,42,32,7.0,Heightened Arousal/Anxiety,2.0,1.0
+P32,43,19,7.0,Heightened Arousal/Anxiety,1.0,6.0
+P32,44,20,7.0,Heightened Arousal/Anxiety,1.0,6.0
+P32,45,15,7.0,Apathy/Detachment,1.0,3.0
+P32,46,24,6.0,Flow (Deep Engagement),3.0,2.0
+P32,47,10,7.0,Heightened Arousal/Anxiety,1.0,1.0
+P32,48,25,7.0,Flow (Deep Engagement),1.0,1.0
+P33,1,21,3.0,Balanced/Normal,6.0,3.0
+P33,2,2,4.0,Flow (Deep Engagement),7.0,2.0
+P33,3,35,1.0,Balanced/Normal,9.0,6.0
+P33,4,14,1.0,Balanced/Normal,9.0,1.0
+P33,5,38,1.0,Balanced/Normal,5.0,2.0
+P33,6,45,2.0,Balanced/Normal,4.0,4.0
+P33,7,8,1.0,Balanced/Normal,8.0,1.0
+P33,8,6,1.0,Balanced/Normal,9.0,1.0
+P33,9,23,2.0,Balanced/Normal,8.0,8.0
+P33,10,7,1.0,Balanced/Normal,9.0,1.0
+P33,11,33,1.0,Balanced/Normal,9.0,1.0
+P33,12,29,3.0,Balanced/Normal,8.0,3.0
+P33,13,44,1.0,Balanced/Normal,7.0,2.0
+P33,14,13,2.0,Balanced/Normal,9.0,1.0
+P33,15,11,2.0,Balanced/Normal,7.0,3.0
+P33,16,42,1.0,Balanced/Normal,9.0,1.0
+P33,17,37,5.0,Balanced/Normal,5.0,5.0
+P33,18,17,1.0,Balanced/Normal,9.0,1.0
+P33,19,18,1.0,Balanced/Normal,8.0,1.0
+P33,20,27,1.0,Balanced/Normal,9.0,1.0
+P33,21,36,2.0,Balanced/Normal,5.0,5.0
+P33,22,31,2.0,Flow (Deep Engagement),5.0,4.0
+P33,23,1,5.0,Balanced/Normal,7.0,1.0
+P33,24,28,1.0,Balanced/Normal,9.0,1.0
+P33,25,34,7.0,Flow (Deep Engagement),1.0,1.0
+P33,26,5,7.0,Heightened Arousal/Anxiety,1.0,6.0
+P33,27,9,7.0,Heightened Arousal/Anxiety,1.0,9.0
+P33,28,4,7.0,Heightened Arousal/Anxiety,1.0,5.0
+P33,29,48,6.0,Heightened Arousal/Anxiety,5.0,6.0
+P33,30,16,7.0,Apathy/Detachment,1.0,9.0
+P33,31,40,6.0,Heightened Arousal/Anxiety,4.0,4.0
+P33,32,12,7.0,Flow (Deep Engagement),2.0,7.0
+P33,33,46,7.0,Apathy/Detachment,3.0,4.0
+P33,34,39,5.0,Heightened Arousal/Anxiety,4.0,4.0
+P33,35,30,7.0,Apathy/Detachment,3.0,7.0
+P33,36,43,5.0,Flow (Deep Engagement),6.0,6.0
+P33,37,41,5.0,Flow (Deep Engagement),4.0,4.0
+P33,38,47,7.0,Heightened Arousal/Anxiety,1.0,6.0
+P33,39,26,5.0,Heightened Arousal/Anxiety,6.0,7.0
+P33,40,3,6.0,Heightened Arousal/Anxiety,1.0,6.0
+P33,41,22,7.0,Apathy/Detachment,9.0,8.0
+P33,42,32,7.0,Apathy/Detachment,3.0,7.0
+P33,43,19,6.0,Flow (Deep Engagement),5.0,5.0
+P33,44,20,7.0,Apathy/Detachment,1.0,7.0
+P33,45,15,5.0,Flow (Deep Engagement),5.0,4.0
+P33,46,24,4.0,Heightened Arousal/Anxiety,4.0,4.0
+P33,47,10,6.0,Heightened Arousal/Anxiety,3.0,5.0
+P33,48,25,6.0,Heightened Arousal/Anxiety,6.0,6.0
+P34,1,21,5.0,Flow (Deep Engagement),8.0,5.0
+P34,2,2,5.0,Heightened Arousal/Anxiety,7.0,9.0
+P34,3,35,6.0,Flow (Deep Engagement),9.0,9.0
+P34,4,14,4.0,Flow (Deep Engagement),8.0,9.0
+P34,5,38,4.0,Flow (Deep Engagement),7.0,6.0
+P34,6,45,6.0,Flow (Deep Engagement),8.0,9.0
+P34,7,8,6.0,Flow (Deep Engagement),6.0,8.0
+P34,8,6,6.0,Flow (Deep Engagement),7.0,7.0
+P34,9,23,5.0,Flow (Deep Engagement),9.0,9.0
+P34,10,7,5.0,Flow (Deep Engagement),7.0,8.0
+P34,11,33,4.0,Balanced/Normal,9.0,9.0
+P34,12,29,6.0,Apathy/Detachment,3.0,8.0
+P34,13,44,4.0,Flow (Deep Engagement),6.0,7.0
+P34,14,13,6.0,Heightened Arousal/Anxiety,9.0,9.0
+P34,15,11,4.0,Flow (Deep Engagement),9.0,9.0
+P34,16,42,4.0,Flow (Deep Engagement),9.0,4.0
+P34,17,37,7.0,Flow (Deep Engagement),9.0,7.0
+P34,18,17,5.0,Flow (Deep Engagement),9.0,9.0
+P34,19,18,4.0,Flow (Deep Engagement),9.0,9.0
+P34,20,27,5.0,Flow (Deep Engagement),9.0,9.0
+P34,21,36,6.0,Flow (Deep Engagement),9.0,8.0
+P34,22,31,7.0,Apathy/Detachment,9.0,8.0
+P34,23,1,6.0,Flow (Deep Engagement),7.0,9.0
+P34,24,28,4.0,Flow (Deep Engagement),9.0,9.0
+P34,25,34,7.0,Apathy/Detachment,1.0,8.0
+P34,26,5,7.0,Heightened Arousal/Anxiety,1.0,9.0
+P34,27,9,7.0,Apathy/Detachment,3.0,9.0
+P34,28,4,7.0,Heightened Arousal/Anxiety,1.0,9.0
+P34,29,48,7.0,Apathy/Detachment,3.0,6.0
+P34,30,16,6.0,Heightened Arousal/Anxiety,1.0,8.0
+P34,31,40,7.0,Apathy/Detachment,2.0,7.0
+P34,32,12,5.0,Heightened Arousal/Anxiety,8.0,7.0
+P34,33,46,6.0,Flow (Deep Engagement),9.0,9.0
+P34,34,39,5.0,Flow (Deep Engagement),6.0,7.0
+P34,35,30,7.0,Balanced/Normal,7.0,8.0
+P34,36,43,7.0,Apathy/Detachment,2.0,6.0
+P34,37,41,6.0,Apathy/Detachment,5.0,8.0
+P34,38,47,7.0,Apathy/Detachment,1.0,3.0
+P34,39,26,6.0,Flow (Deep Engagement),8.0,7.0
+P34,40,3,6.0,Apathy/Detachment,3.0,8.0
+P34,41,22,7.0,Heightened Arousal/Anxiety,1.0,8.0
+P34,42,32,7.0,Apathy/Detachment,3.0,7.0
+P34,43,19,7.0,Heightened Arousal/Anxiety,5.0,7.0
+P34,44,20,7.0,Heightened Arousal/Anxiety,6.0,9.0
+P34,45,15,6.0,Apathy/Detachment,2.0,9.0
+P34,46,24,7.0,Apathy/Detachment,9.0,9.0
+P34,47,10,7.0,Apathy/Detachment,3.0,9.0
+P34,48,25,5.0,Heightened Arousal/Anxiety,4.0,4.0
+P35,1,21,6.0,Balanced/Normal,7.0,7.0
+P35,2,2,4.0,Heightened Arousal/Anxiety,6.0,6.0
+P35,3,35,6.0,Balanced/Normal,8.0,8.0
+P35,4,14,6.0,Balanced/Normal,7.0,7.0
+P35,5,38,7.0,Flow (Deep Engagement),9.0,9.0
+P35,6,45,5.0,Flow (Deep Engagement),7.0,7.0
+P35,7,8,5.0,Flow (Deep Engagement),6.0,6.0
+P35,8,6,6.0,Balanced/Normal,7.0,8.0
+P35,9,23,6.0,Balanced/Normal,8.0,8.0
+P35,10,7,6.0,Balanced/Normal,8.0,8.0
+P35,11,33,6.0,Balanced/Normal,8.0,8.0
+P35,12,29,6.0,Apathy/Detachment,5.0,5.0
+P35,13,44,6.0,Balanced/Normal,9.0,9.0
+P35,14,13,6.0,Balanced/Normal,9.0,9.0
+P35,15,11,6.0,Balanced/Normal,9.0,9.0
+P35,16,42,6.0,Balanced/Normal,8.0,8.0
+P35,17,37,6.0,Flow (Deep Engagement),8.0,8.0
+P35,18,17,6.0,Balanced/Normal,9.0,9.0
+P35,19,18,6.0,Balanced/Normal,9.0,9.0
+P35,20,27,5.0,Balanced/Normal,7.0,7.0
+P35,21,36,6.0,Balanced/Normal,8.0,8.0
+P35,22,31,6.0,Heightened Arousal/Anxiety,7.0,7.0
+P35,23,1,5.0,Balanced/Normal,9.0,7.0
+P35,24,28,7.0,Balanced/Normal,9.0,9.0
+P35,25,34,7.0,Heightened Arousal/Anxiety,1.0,3.0
+P35,26,5,6.0,Heightened Arousal/Anxiety,5.0,5.0
+P35,27,9,7.0,Heightened Arousal/Anxiety,3.0,4.0
+P35,28,4,7.0,Heightened Arousal/Anxiety,4.0,6.0
+P35,29,48,7.0,Flow (Deep Engagement),2.0,4.0
+P35,30,16,7.0,Heightened Arousal/Anxiety,4.0,4.0
+P35,31,40,5.0,Heightened Arousal/Anxiety,5.0,5.0
+P35,32,12,6.0,Heightened Arousal/Anxiety,3.0,4.0
+P35,33,46,5.0,Balanced/Normal,6.0,6.0
+P35,34,39,6.0,Balanced/Normal,6.0,6.0
+P35,35,30,5.0,Apathy/Detachment,6.0,6.0
+P35,36,43,5.0,Balanced/Normal,7.0,7.0
+P35,37,41,6.0,Flow (Deep Engagement),6.0,6.0
+P35,38,47,7.0,Heightened Arousal/Anxiety,7.0,7.0
+P35,39,26,5.0,Balanced/Normal,4.0,4.0
+P35,40,3,6.0,Flow (Deep Engagement),4.0,5.0
+P35,41,22,7.0,Heightened Arousal/Anxiety,3.0,3.0
+P35,42,32,7.0,Flow (Deep Engagement),3.0,3.0
+P35,43,19,7.0,Heightened Arousal/Anxiety,4.0,3.0
+P35,44,20,7.0,Heightened Arousal/Anxiety,4.0,4.0
+P35,45,15,6.0,Heightened Arousal/Anxiety,4.0,3.0
+P35,46,24,6.0,Heightened Arousal/Anxiety,5.0,4.0
+P35,47,10,7.0,Heightened Arousal/Anxiety,4.0,5.0
+P35,48,25,6.0,Heightened Arousal/Anxiety,4.0,4.0
+P36,1,21,7.0,Flow (Deep Engagement),9.0,9.0
+P36,2,2,5.0,Flow (Deep Engagement),8.0,8.0
+P36,3,35,5.0,Flow (Deep Engagement),9.0,9.0
+P36,4,14,5.0,Flow (Deep Engagement),7.0,9.0
+P36,5,38,5.0,Balanced/Normal,7.0,7.0
+P36,6,45,4.0,Flow (Deep Engagement),7.0,7.0
+P36,7,8,5.0,Flow (Deep Engagement),6.0,2.0
+P36,8,6,4.0,Flow (Deep Engagement),7.0,7.0
+P36,9,23,4.0,Flow (Deep Engagement),7.0,7.0
+P36,10,7,6.0,Flow (Deep Engagement),5.0,5.0
+P36,11,33,4.0,Balanced/Normal,9.0,9.0
+P36,12,29,4.0,Balanced/Normal,5.0,9.0
+P36,13,44,5.0,Flow (Deep Engagement),8.0,7.0
+P36,14,13,7.0,Flow (Deep Engagement),7.0,7.0
+P36,15,11,6.0,Flow (Deep Engagement),9.0,7.0
+P36,16,42,5.0,Flow (Deep Engagement),9.0,9.0
+P36,17,37,5.0,Flow (Deep Engagement),9.0,9.0
+P36,18,17,7.0,Flow (Deep Engagement),9.0,9.0
+P36,19,18,5.0,Flow (Deep Engagement),9.0,9.0
+P36,20,27,4.0,Flow (Deep Engagement),9.0,9.0
+P36,21,36,7.0,Balanced/Normal,9.0,9.0
+P36,22,31,5.0,Balanced/Normal,9.0,9.0
+P36,23,1,5.0,Flow (Deep Engagement),8.0,5.0
+P36,24,28,5.0,Flow (Deep Engagement),7.0,7.0
+P36,25,34,7.0,Heightened Arousal/Anxiety,9.0,9.0
+P36,26,5,3.0,Heightened Arousal/Anxiety,6.0,7.0
+P36,27,9,7.0,Heightened Arousal/Anxiety,8.0,7.0
+P36,28,4,3.0,Flow (Deep Engagement),9.0,7.0
+P36,29,48,4.0,Heightened Arousal/Anxiety,5.0,6.0
+P36,30,16,7.0,Heightened Arousal/Anxiety,2.0,5.0
+P36,31,40,7.0,Heightened Arousal/Anxiety,2.0,5.0
+P36,32,12,5.0,Balanced/Normal,7.0,7.0
+P36,33,46,5.0,Flow (Deep Engagement),5.0,7.0
+P36,34,39,5.0,Balanced/Normal,5.0,5.0
+P36,35,30,4.0,Balanced/Normal,5.0,6.0
+P36,36,43,5.0,Heightened Arousal/Anxiety,7.0,7.0
+P36,37,41,4.0,Heightened Arousal/Anxiety,5.0,3.0
+P36,38,47,5.0,Flow (Deep Engagement),6.0,6.0
+P36,39,26,4.0,Balanced/Normal,5.0,5.0
+P36,40,3,4.0,Flow (Deep Engagement),7.0,7.0
+P36,41,22,7.0,Heightened Arousal/Anxiety,9.0,9.0
+P36,42,32,6.0,Heightened Arousal/Anxiety,8.0,9.0
+P36,43,19,7.0,Heightened Arousal/Anxiety,5.0,5.0
+P36,44,20,7.0,Apathy/Detachment,1.0,5.0
+P36,45,15,7.0,Apathy/Detachment,9.0,9.0
+P36,46,24,7.0,Heightened Arousal/Anxiety,7.0,8.0
+P36,47,10,6.0,Apathy/Detachment,8.0,7.0
+P36,48,25,4.0,Flow (Deep Engagement),5.0,5.0
+P37,1,21,1.0,Flow (Deep Engagement),8.0,5.0
+P37,2,2,1.0,Heightened Arousal/Anxiety,6.0,4.0
+P37,3,35,1.0,Balanced/Normal,8.0,4.0
+P37,4,14,1.0,Flow (Deep Engagement),9.0,4.0
+P37,5,38,1.0,Balanced/Normal,9.0,4.0
+P37,6,45,2.0,Balanced/Normal,7.0,3.0
+P37,7,8,1.0,Balanced/Normal,9.0,4.0
+P37,8,6,1.0,Heightened Arousal/Anxiety,7.0,3.0
+P37,9,23,1.0,Flow (Deep Engagement),9.0,8.0
+P37,10,7,1.0,Flow (Deep Engagement),9.0,8.0
+P37,11,33,1.0,Balanced/Normal,5.0,1.0
+P37,12,29,2.0,Heightened Arousal/Anxiety,7.0,5.0
+P37,13,44,1.0,Flow (Deep Engagement),9.0,5.0
+P37,14,13,1.0,Balanced/Normal,9.0,4.0
+P37,15,11,1.0,Flow (Deep Engagement),7.0,1.0
+P37,16,42,1.0,Flow (Deep Engagement),7.0,4.0
+P37,17,37,1.0,Balanced/Normal,9.0,3.0
+P37,18,17,1.0,Balanced/Normal,8.0,4.0
+P37,19,18,1.0,Balanced/Normal,8.0,8.0
+P37,20,27,1.0,Flow (Deep Engagement),6.0,5.0
+P37,21,36,6.0,Balanced/Normal,9.0,4.0
+P37,22,31,1.0,Flow (Deep Engagement),8.0,4.0
+P37,23,1,2.0,Heightened Arousal/Anxiety,3.0,2.0
+P37,24,28,1.0,Flow (Deep Engagement),7.0,3.0
+P37,25,34,7.0,Heightened Arousal/Anxiety,3.0,4.0
+P37,26,5,6.0,Flow (Deep Engagement),1.0,7.0
+P37,27,9,6.0,Heightened Arousal/Anxiety,2.0,7.0
+P37,28,4,7.0,Heightened Arousal/Anxiety,1.0,6.0
+P37,29,48,6.0,Apathy/Detachment,2.0,6.0
+P37,30,16,7.0,Heightened Arousal/Anxiety,1.0,8.0
+P37,31,40,1.0,Heightened Arousal/Anxiety,2.0,7.0
+P37,32,12,7.0,Heightened Arousal/Anxiety,1.0,8.0
+P37,33,46,7.0,Heightened Arousal/Anxiety,5.0,5.0
+P37,34,39,5.0,Heightened Arousal/Anxiety,3.0,6.0
+P37,35,30,2.0,Flow (Deep Engagement),6.0,4.0
+P37,36,43,4.0,Balanced/Normal,3.0,4.0
+P37,37,41,6.0,Flow (Deep Engagement),3.0,7.0
+P37,38,47,7.0,Flow (Deep Engagement),1.0,8.0
+P37,39,26,5.0,Heightened Arousal/Anxiety,3.0,3.0
+P37,40,3,6.0,Heightened Arousal/Anxiety,1.0,6.0
+P37,41,22,6.0,Heightened Arousal/Anxiety,2.0,6.0
+P37,42,32,6.0,Heightened Arousal/Anxiety,1.0,7.0
+P37,43,19,6.0,Heightened Arousal/Anxiety,2.0,7.0
+P37,44,20,7.0,Heightened Arousal/Anxiety,1.0,9.0
+P37,45,15,6.0,Heightened Arousal/Anxiety,2.0,5.0
+P37,46,24,5.0,Heightened Arousal/Anxiety,3.0,5.0
+P37,47,10,6.0,Heightened Arousal/Anxiety,1.0,7.0
+P37,48,25,5.0,Heightened Arousal/Anxiety,3.0,6.0
+P38,1,21,2.0,Balanced/Normal,5.0,1.0
+P38,2,2,2.0,Flow (Deep Engagement),4.0,2.0
+P38,3,35,2.0,Balanced/Normal,6.0,1.0
+P38,4,14,3.0,Balanced/Normal,6.0,2.0
+P38,5,38,3.0,Balanced/Normal,6.0,2.0
+P38,6,45,2.0,Flow (Deep Engagement),5.0,1.0
+P38,7,8,4.0,Balanced/Normal,4.0,2.0
+P38,8,6,2.0,Balanced/Normal,6.0,2.0
+P38,9,23,2.0,Flow (Deep Engagement),5.0,4.0
+P38,10,7,1.0,Balanced/Normal,6.0,2.0
+P38,11,33,1.0,Balanced/Normal,5.0,1.0
+P38,12,29,2.0,Balanced/Normal,6.0,3.0
+P38,13,44,1.0,Balanced/Normal,7.0,1.0
+P38,14,13,2.0,Balanced/Normal,6.0,4.0
+P38,15,11,3.0,Flow (Deep Engagement),2.0,2.0
+P38,16,42,2.0,Balanced/Normal,4.0,6.0
+P38,17,37,2.0,Flow (Deep Engagement),9.0,1.0
+P38,18,17,1.0,Balanced/Normal,4.0,4.0
+P38,19,18,2.0,Heightened Arousal/Anxiety,6.0,5.0
+P38,20,27,1.0,Balanced/Normal,6.0,2.0
+P38,21,36,6.0,Balanced/Normal,5.0,4.0
+P38,22,31,3.0,Balanced/Normal,4.0,2.0
+P38,23,1,1.0,Balanced/Normal,7.0,1.0
+P38,24,28,2.0,Balanced/Normal,7.0,1.0
+P38,25,34,6.0,Heightened Arousal/Anxiety,2.0,4.0
+P38,26,5,5.0,Heightened Arousal/Anxiety,2.0,6.0
+P38,27,9,6.0,Heightened Arousal/Anxiety,4.0,4.0
+P38,28,4,5.0,Heightened Arousal/Anxiety,2.0,6.0
+P38,29,48,3.0,Balanced/Normal,4.0,2.0
+P38,30,16,6.0,Heightened Arousal/Anxiety,2.0,6.0
+P38,31,40,6.0,Heightened Arousal/Anxiety,2.0,6.0
+P38,32,12,6.0,Heightened Arousal/Anxiety,6.0,4.0
+P38,33,46,6.0,Heightened Arousal/Anxiety,4.0,4.0
+P38,34,39,3.0,Balanced/Normal,6.0,2.0
+P38,35,30,6.0,Heightened Arousal/Anxiety,3.0,6.0
+P38,36,43,4.0,Balanced/Normal,4.0,2.0
+P38,37,41,3.0,Balanced/Normal,5.0,2.0
+P38,38,47,6.0,Heightened Arousal/Anxiety,2.0,5.0
+P38,39,26,6.0,Heightened Arousal/Anxiety,2.0,6.0
+P38,40,3,6.0,Heightened Arousal/Anxiety,1.0,8.0
+P38,41,22,6.0,Flow (Deep Engagement),3.0,5.0
+P38,42,32,6.0,Heightened Arousal/Anxiety,1.0,6.0
+P38,43,19,5.0,Heightened Arousal/Anxiety,3.0,6.0
+P38,44,20,6.0,Heightened Arousal/Anxiety,2.0,7.0
+P38,45,15,7.0,Flow (Deep Engagement),2.0,4.0
+P38,46,24,3.0,Flow (Deep Engagement),3.0,2.0
+P38,47,10,6.0,Apathy/Detachment,5.0,4.0
+P38,48,25,6.0,Heightened Arousal/Anxiety,2.0,3.0
+P39,1,21,4.0,Flow (Deep Engagement),5.0,4.0
+P39,2,2,4.0,Flow (Deep Engagement),5.0,6.0
+P39,3,35,4.0,Flow (Deep Engagement),5.0,6.0
+P39,4,14,5.0,Flow (Deep Engagement),5.0,4.0
+P39,5,38,5.0,Flow (Deep Engagement),5.0,5.0
+P39,6,45,5.0,Flow (Deep Engagement),5.0,4.0
+P39,7,8,5.0,Flow (Deep Engagement),5.0,4.0
+P39,8,6,5.0,Flow (Deep Engagement),5.0,5.0
+P39,9,23,4.0,Flow (Deep Engagement),5.0,6.0
+P39,10,7,5.0,Flow (Deep Engagement),5.0,4.0
+P39,11,33,4.0,Flow (Deep Engagement),5.0,5.0
+P39,12,29,5.0,Flow (Deep Engagement),5.0,4.0
+P39,13,44,4.0,Flow (Deep Engagement),5.0,5.0
+P39,14,13,5.0,Flow (Deep Engagement),5.0,5.0
+P39,15,11,5.0,Flow (Deep Engagement),3.0,4.0
+P39,16,42,5.0,Flow (Deep Engagement),5.0,5.0
+P39,17,37,4.0,Flow (Deep Engagement),5.0,5.0
+P39,18,17,5.0,Flow (Deep Engagement),5.0,3.0
+P39,19,18,5.0,Flow (Deep Engagement),5.0,6.0
+P39,20,27,4.0,Flow (Deep Engagement),5.0,6.0
+P39,21,36,4.0,Flow (Deep Engagement),5.0,6.0
+P39,22,31,5.0,Flow (Deep Engagement),5.0,4.0
+P39,23,1,4.0,Flow (Deep Engagement),5.0,6.0
+P39,24,28,5.0,Flow (Deep Engagement),4.0,5.0
+P39,25,34,4.0,Flow (Deep Engagement),5.0,5.0
+P39,26,5,5.0,Flow (Deep Engagement),5.0,5.0
+P39,27,9,4.0,Flow (Deep Engagement),5.0,4.0
+P39,28,4,5.0,Flow (Deep Engagement),4.0,6.0
+P39,29,48,5.0,Flow (Deep Engagement),5.0,4.0
+P39,30,16,4.0,Flow (Deep Engagement),5.0,4.0
+P39,31,40,4.0,Flow (Deep Engagement),5.0,4.0
+P39,32,12,4.0,Flow (Deep Engagement),5.0,5.0
+P39,33,46,4.0,Flow (Deep Engagement),4.0,5.0
+P39,34,39,4.0,Flow (Deep Engagement),4.0,5.0
+P39,35,30,4.0,Flow (Deep Engagement),4.0,4.0
+P39,36,43,4.0,Flow (Deep Engagement),5.0,5.0
+P39,37,41,4.0,Flow (Deep Engagement),5.0,5.0
+P39,38,47,4.0,Flow (Deep Engagement),5.0,4.0
+P39,39,26,4.0,Flow (Deep Engagement),5.0,4.0
+P39,40,3,4.0,Flow (Deep Engagement),5.0,6.0
+P39,41,22,4.0,Flow (Deep Engagement),6.0,5.0
+P39,42,32,4.0,Flow (Deep Engagement),5.0,4.0
+P39,43,19,5.0,Flow (Deep Engagement),4.0,5.0
+P39,44,20,5.0,Heightened Arousal/Anxiety,5.0,4.0
+P39,45,15,5.0,Flow (Deep Engagement),4.0,5.0
+P39,46,24,5.0,Flow (Deep Engagement),4.0,4.0
+P39,47,10,4.0,Flow (Deep Engagement),5.0,4.0
+P39,48,25,4.0,Flow (Deep Engagement),6.0,5.0
+P40,1,21,1.0,Flow (Deep Engagement),6.0,4.0
+P40,2,2,1.0,Flow (Deep Engagement),6.0,5.0
+P40,3,35,1.0,Flow (Deep Engagement),7.0,5.0
+P40,4,14,1.0,Flow (Deep Engagement),6.0,5.0
+P40,5,38,1.0,Balanced/Normal,5.0,5.0
+P40,6,45,1.0,Balanced/Normal,5.0,5.0
+P40,7,8,1.0,Flow (Deep Engagement),7.0,4.0
+P40,8,6,1.0,Flow (Deep Engagement),7.0,4.0
+P40,9,23,1.0,Flow (Deep Engagement),5.0,5.0
+P40,10,7,1.0,Flow (Deep Engagement),6.0,5.0
+P40,11,33,1.0,Balanced/Normal,5.0,5.0
+P40,12,29,1.0,Flow (Deep Engagement),5.0,5.0
+P40,13,44,1.0,Flow (Deep Engagement),6.0,5.0
+P40,14,13,1.0,Flow (Deep Engagement),7.0,6.0
+P40,15,11,1.0,Flow (Deep Engagement),7.0,5.0
+P40,16,42,1.0,Flow (Deep Engagement),6.0,6.0
+P40,17,37,1.0,Flow (Deep Engagement),6.0,5.0
+P40,18,17,1.0,Flow (Deep Engagement),6.0,5.0
+P40,19,18,1.0,Flow (Deep Engagement),6.0,5.0
+P40,20,27,1.0,Flow (Deep Engagement),6.0,5.0
+P40,21,36,1.0,Balanced/Normal,6.0,5.0
+P40,22,31,1.0,Flow (Deep Engagement),6.0,5.0
+P40,23,1,1.0,Flow (Deep Engagement),8.0,6.0
+P40,24,28,1.0,Flow (Deep Engagement),5.0,5.0
+P40,25,34,6.0,Apathy/Detachment,2.0,7.0
+P40,26,5,5.0,Apathy/Detachment,3.0,6.0
+P40,27,9,4.0,Apathy/Detachment,3.0,6.0
+P40,28,4,6.0,Heightened Arousal/Anxiety,3.0,6.0
+P40,29,48,3.0,Balanced/Normal,4.0,5.0
+P40,30,16,5.0,Heightened Arousal/Anxiety,3.0,7.0
+P40,31,40,4.0,Heightened Arousal/Anxiety,4.0,6.0
+P40,32,12,4.0,Heightened Arousal/Anxiety,4.0,6.0
+P40,33,46,4.0,Heightened Arousal/Anxiety,4.0,5.0
+P40,34,39,3.0,Heightened Arousal/Anxiety,4.0,6.0
+P40,35,30,3.0,Heightened Arousal/Anxiety,3.0,6.0
+P40,36,43,3.0,Apathy/Detachment,4.0,5.0
+P40,37,41,2.0,Balanced/Normal,5.0,5.0
+P40,38,47,5.0,Heightened Arousal/Anxiety,3.0,5.0
+P40,39,26,4.0,Apathy/Detachment,2.0,7.0
+P40,40,3,4.0,Heightened Arousal/Anxiety,4.0,3.0
+P40,41,22,4.0,Heightened Arousal/Anxiety,3.0,6.0
+P40,42,32,3.0,Heightened Arousal/Anxiety,4.0,5.0
+P40,43,19,3.0,Heightened Arousal/Anxiety,4.0,6.0
+P40,44,20,6.0,Heightened Arousal/Anxiety,2.0,6.0
+P40,45,15,3.0,Heightened Arousal/Anxiety,4.0,5.0
+P40,46,24,2.0,Heightened Arousal/Anxiety,4.0,5.0
+P40,47,10,4.0,Apathy/Detachment,3.0,6.0
+P40,48,25,3.0,Heightened Arousal/Anxiety,4.0,5.0
+P41,1,21,1.0,Balanced/Normal,5.0,4.0
+P41,2,2,1.0,Flow (Deep Engagement),3.0,5.0
+P41,3,35,1.0,Balanced/Normal,6.0,1.0
+P41,4,14,1.0,Heightened Arousal/Anxiety,9.0,1.0
+P41,5,38,3.0,Balanced/Normal,3.0,1.0
+P41,6,45,3.0,Heightened Arousal/Anxiety,1.0,2.0
+P41,7,8,1.0,Flow (Deep Engagement),9.0,1.0
+P41,8,6,1.0,Flow (Deep Engagement),9.0,1.0
+P41,9,23,1.0,Heightened Arousal/Anxiety,5.0,1.0
+P41,10,7,1.0,Heightened Arousal/Anxiety,4.0,4.0
+P41,11,33,1.0,Balanced/Normal,5.0,1.0
+P41,12,29,1.0,Flow (Deep Engagement),5.0,1.0
+P41,13,44,4.0,Heightened Arousal/Anxiety,3.0,5.0
+P41,14,13,1.0,Flow (Deep Engagement),5.0,1.0
+P41,15,11,1.0,Flow (Deep Engagement),9.0,9.0
+P41,16,42,1.0,Balanced/Normal,5.0,1.0
+P41,17,37,1.0,Balanced/Normal,4.0,1.0
+P41,18,17,1.0,Flow (Deep Engagement),9.0,3.0
+P41,19,18,1.0,Flow (Deep Engagement),9.0,3.0
+P41,20,27,1.0,Balanced/Normal,5.0,3.0
+P41,21,36,1.0,Balanced/Normal,5.0,1.0
+P41,22,31,1.0,Balanced/Normal,4.0,5.0
+P41,23,1,5.0,Balanced/Normal,3.0,7.0
+P41,24,28,1.0,Balanced/Normal,5.0,5.0
+P41,25,34,7.0,Apathy/Detachment,1.0,3.0
+P41,26,5,7.0,Heightened Arousal/Anxiety,3.0,6.0
+P41,27,9,7.0,Apathy/Detachment,1.0,5.0
+P41,28,4,7.0,Heightened Arousal/Anxiety,3.0,6.0
+P41,29,48,6.0,Heightened Arousal/Anxiety,3.0,5.0
+P41,30,16,7.0,Heightened Arousal/Anxiety,1.0,7.0
+P41,31,40,4.0,Heightened Arousal/Anxiety,3.0,4.0
+P41,32,12,7.0,Heightened Arousal/Anxiety,1.0,4.0
+P41,33,46,6.0,Heightened Arousal/Anxiety,2.0,2.0
+P41,34,39,7.0,Heightened Arousal/Anxiety,1.0,3.0
+P41,35,30,3.0,Heightened Arousal/Anxiety,5.0,2.0
+P41,36,43,4.0,Heightened Arousal/Anxiety,4.0,2.0
+P41,37,41,5.0,Balanced/Normal,2.0,1.0
+P41,38,47,3.0,Heightened Arousal/Anxiety,2.0,1.0
+P41,39,26,5.0,Apathy/Detachment,3.0,5.0
+P41,40,3,7.0,Heightened Arousal/Anxiety,6.0,5.0
+P41,41,22,7.0,Apathy/Detachment,1.0,5.0
+P41,42,32,4.0,Heightened Arousal/Anxiety,4.0,1.0
+P41,43,19,7.0,Heightened Arousal/Anxiety,3.0,6.0
+P41,44,20,7.0,Apathy/Detachment,1.0,5.0
+P41,45,15,5.0,Heightened Arousal/Anxiety,3.0,3.0
+P41,46,24,7.0,Heightened Arousal/Anxiety,3.0,5.0
+P41,47,10,7.0,Apathy/Detachment,1.0,5.0
+P41,48,25,7.0,Heightened Arousal/Anxiety,1.0,1.0
+P42,1,21,6.0,Apathy/Detachment,3.0,7.0
+P42,2,2,7.0,Flow (Deep Engagement),7.0,8.0
+P42,3,35,5.0,Balanced/Normal,6.0,6.0
+P42,4,14,3.0,Heightened Arousal/Anxiety,4.0,6.0
+P42,5,38,2.0,Balanced/Normal,5.0,7.0
+P42,6,45,3.0,Balanced/Normal,8.0,7.0
+P42,7,8,5.0,Heightened Arousal/Anxiety,5.0,8.0
+P42,8,6,7.0,Flow (Deep Engagement),4.0,8.0
+P42,9,23,3.0,Flow (Deep Engagement),7.0,4.0
+P42,10,7,7.0,Heightened Arousal/Anxiety,7.0,9.0
+P42,11,33,4.0,Flow (Deep Engagement),7.0,5.0
+P42,12,29,1.0,Balanced/Normal,4.0,6.0
+P42,13,44,7.0,Apathy/Detachment,1.0,1.0
+P42,14,13,7.0,Apathy/Detachment,6.0,5.0
+P42,15,11,4.0,Apathy/Detachment,8.0,6.0
+P42,16,42,7.0,Apathy/Detachment,6.0,5.0
+P42,17,37,4.0,Flow (Deep Engagement),4.0,2.0
+P42,18,17,6.0,Apathy/Detachment,5.0,5.0
+P42,19,18,7.0,Apathy/Detachment,4.0,7.0
+P42,20,27,6.0,Apathy/Detachment,7.0,7.0
+P42,21,36,4.0,Flow (Deep Engagement),5.0,7.0
+P42,22,31,6.0,Apathy/Detachment,4.0,6.0
+P42,23,1,6.0,Heightened Arousal/Anxiety,9.0,8.0
+P42,24,28,3.0,Flow (Deep Engagement),4.0,5.0
+P42,25,34,3.0,Flow (Deep Engagement),7.0,7.0
+P42,26,5,5.0,Apathy/Detachment,5.0,6.0
+P42,27,9,2.0,Flow (Deep Engagement),5.0,5.0
+P42,28,4,6.0,Heightened Arousal/Anxiety,9.0,9.0
+P42,29,48,7.0,Heightened Arousal/Anxiety,4.0,7.0
+P42,30,16,6.0,Apathy/Detachment,4.0,7.0
+P42,31,40,5.0,Heightened Arousal/Anxiety,7.0,9.0
+P42,32,12,7.0,Flow (Deep Engagement),3.0,5.0
+P42,33,46,7.0,Apathy/Detachment,6.0,8.0
+P42,34,39,4.0,Heightened Arousal/Anxiety,7.0,6.0
+P42,35,30,5.0,Flow (Deep Engagement),9.0,8.0
+P42,36,43,2.0,Flow (Deep Engagement),8.0,4.0
+P42,37,41,6.0,Apathy/Detachment,5.0,4.0
+P42,38,47,4.0,Apathy/Detachment,3.0,5.0
+P42,39,26,4.0,Balanced/Normal,4.0,7.0
+P42,40,3,7.0,Apathy/Detachment,9.0,8.0
+P42,41,22,7.0,Apathy/Detachment,6.0,7.0
+P42,42,32,6.0,Flow (Deep Engagement),5.0,8.0
+P42,43,19,6.0,Heightened Arousal/Anxiety,3.0,6.0
+P42,44,20,6.0,Heightened Arousal/Anxiety,6.0,7.0
+P42,45,15,6.0,Flow (Deep Engagement),1.0,5.0
+P42,46,24,7.0,Apathy/Detachment,9.0,9.0
+P42,47,10,6.0,Flow (Deep Engagement),9.0,9.0
+P42,48,25,4.0,Apathy/Detachment,9.0,7.0
+P43,1,21,2.0,Flow (Deep Engagement),9.0,9.0
+P43,2,2,3.0,Heightened Arousal/Anxiety,6.0,3.0
+P43,3,35,1.0,Balanced/Normal,9.0,9.0
+P43,4,14,2.0,Flow (Deep Engagement),9.0,9.0
+P43,5,38,1.0,Flow (Deep Engagement),9.0,9.0
+P43,6,45,1.0,Balanced/Normal,9.0,9.0
+P43,7,8,3.0,Balanced/Normal,8.0,5.0
+P43,8,6,3.0,Balanced/Normal,9.0,6.0
+P43,9,23,1.0,Balanced/Normal,9.0,9.0
+P43,10,7,1.0,Heightened Arousal/Anxiety,8.0,8.0
+P43,11,33,1.0,Balanced/Normal,7.0,6.0
+P43,12,29,4.0,Flow (Deep Engagement),5.0,5.0
+P43,13,44,1.0,Flow (Deep Engagement),9.0,9.0
+P43,14,13,2.0,Balanced/Normal,9.0,7.0
+P43,15,11,3.0,Flow (Deep Engagement),9.0,8.0
+P43,16,42,1.0,Balanced/Normal,9.0,9.0
+P43,17,37,2.0,Flow (Deep Engagement),8.0,7.0
+P43,18,17,2.0,Flow (Deep Engagement),9.0,6.0
+P43,19,18,2.0,Flow (Deep Engagement),9.0,9.0
+P43,20,27,1.0,Flow (Deep Engagement),7.0,7.0
+P43,21,36,1.0,Balanced/Normal,9.0,9.0
+P43,22,31,1.0,Flow (Deep Engagement),9.0,9.0
+P43,23,1,5.0,Balanced/Normal,8.0,7.0
+P43,24,28,7.0,Balanced/Normal,4.0,7.0
+P43,25,34,7.0,Apathy/Detachment,1.0,7.0
+P43,26,5,7.0,Apathy/Detachment,1.0,7.0
+P43,27,9,7.0,Apathy/Detachment,2.0,7.0
+P43,28,4,7.0,Apathy/Detachment,1.0,8.0
+P43,29,48,7.0,Apathy/Detachment,1.0,7.0
+P43,30,16,7.0,Heightened Arousal/Anxiety,1.0,6.0
+P43,31,40,6.0,Heightened Arousal/Anxiety,3.0,6.0
+P43,32,12,7.0,Heightened Arousal/Anxiety,1.0,7.0
+P43,33,46,6.0,Flow (Deep Engagement),2.0,7.0
+P43,34,39,6.0,Heightened Arousal/Anxiety,2.0,7.0
+P43,35,30,7.0,Heightened Arousal/Anxiety,1.0,8.0
+P43,36,43,5.0,Apathy/Detachment,2.0,5.0
+P43,37,41,6.0,Flow (Deep Engagement),3.0,6.0
+P43,38,47,7.0,Heightened Arousal/Anxiety,1.0,7.0
+P43,39,26,6.0,Apathy/Detachment,2.0,6.0
+P43,40,3,7.0,Heightened Arousal/Anxiety,1.0,6.0
+P43,41,22,5.0,Flow (Deep Engagement),3.0,6.0
+P43,42,32,6.0,Heightened Arousal/Anxiety,2.0,7.0
+P43,43,19,6.0,Heightened Arousal/Anxiety,2.0,7.0
+P43,44,20,7.0,Heightened Arousal/Anxiety,1.0,7.0
+P43,45,15,7.0,Heightened Arousal/Anxiety,2.0,6.0
+P43,46,24,6.0,Heightened Arousal/Anxiety,3.0,7.0
+P43,47,10,6.0,Heightened Arousal/Anxiety,3.0,6.0
+P43,48,25,6.0,Heightened Arousal/Anxiety,3.0,7.0
+P44,1,21,1.0,Balanced/Normal,9.0,1.0
+P44,2,2,4.0,Flow (Deep Engagement),6.0,4.0
+P44,3,35,1.0,Balanced/Normal,8.0,5.0
+P44,4,14,1.0,Balanced/Normal,8.0,2.0
+P44,5,38,2.0,Heightened Arousal/Anxiety,5.0,6.0
+P44,6,45,2.0,Balanced/Normal,7.0,6.0
+P44,7,8,1.0,Balanced/Normal,8.0,2.0
+P44,8,6,3.0,Balanced/Normal,7.0,1.0
+P44,9,23,1.0,Balanced/Normal,9.0,1.0
+P44,10,7,1.0,Balanced/Normal,7.0,2.0
+P44,11,33,1.0,Balanced/Normal,8.0,2.0
+P44,12,29,3.0,Heightened Arousal/Anxiety,6.0,3.0
+P44,13,44,1.0,Balanced/Normal,6.0,5.0
+P44,14,13,1.0,Balanced/Normal,9.0,1.0
+P44,15,11,1.0,Balanced/Normal,7.0,1.0
+P44,16,42,2.0,Balanced/Normal,6.0,7.0
+P44,17,37,2.0,Flow (Deep Engagement),3.0,5.0
+P44,18,17,1.0,Balanced/Normal,7.0,2.0
+P44,19,18,1.0,Balanced/Normal,7.0,3.0
+P44,20,27,1.0,Balanced/Normal,8.0,1.0
+P44,21,36,2.0,Balanced/Normal,7.0,7.0
+P44,22,31,2.0,Balanced/Normal,7.0,2.0
+P44,23,1,3.0,Heightened Arousal/Anxiety,5.0,6.0
+P44,24,28,1.0,Balanced/Normal,8.0,2.0
+P44,25,34,6.0,Apathy/Detachment,2.0,3.0
+P44,26,5,7.0,Heightened Arousal/Anxiety,3.0,8.0
+P44,27,9,7.0,Apathy/Detachment,1.0,8.0
+P44,28,4,6.0,Heightened Arousal/Anxiety,2.0,6.0
+P44,29,48,5.0,Flow (Deep Engagement),2.0,3.0
+P44,30,16,5.0,Heightened Arousal/Anxiety,3.0,5.0
+P44,31,40,7.0,Apathy/Detachment,2.0,3.0
+P44,32,12,5.0,Heightened Arousal/Anxiety,4.0,4.0
+P44,33,46,6.0,Heightened Arousal/Anxiety,4.0,5.0
+P44,34,39,2.0,Heightened Arousal/Anxiety,6.0,5.0
+P44,35,30,6.0,Flow (Deep Engagement),2.0,7.0
+P44,36,43,3.0,Heightened Arousal/Anxiety,4.0,4.0
+P44,37,41,2.0,Heightened Arousal/Anxiety,7.0,7.0
+P44,38,47,7.0,Flow (Deep Engagement),2.0,3.0
+P44,39,26,2.0,Balanced/Normal,8.0,2.0
+P44,40,3,6.0,Heightened Arousal/Anxiety,2.0,4.0
+P44,41,22,4.0,Heightened Arousal/Anxiety,4.0,5.0
+P44,42,32,3.0,Heightened Arousal/Anxiety,4.0,5.0
+P44,43,19,3.0,Heightened Arousal/Anxiety,4.0,4.0
+P44,44,20,7.0,Apathy/Detachment,1.0,9.0
+P44,45,15,5.0,Heightened Arousal/Anxiety,4.0,4.0
+P44,46,24,4.0,Heightened Arousal/Anxiety,5.0,5.0
+P44,47,10,6.0,Apathy/Detachment,1.0,9.0
+P44,48,25,3.0,Heightened Arousal/Anxiety,5.0,5.0

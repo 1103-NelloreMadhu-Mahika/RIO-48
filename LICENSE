@@ -1,0 +1,25 @@
+RIO-48 dataset, documentation, figures and web page
+Copyright (c) 2026 Soliana Fikru, Mahika Nellore Madhu, Joanna Lopez, and Frederick C. Harris, Jr.
+University of Nevada, Reno
+
+This work (the files in data/, assets/fig1_pipeline.png, index.html, style.css,
+README.md and the Markdown documentation) is licensed under the Creative Commons
+Attribution 4.0 International License (CC BY 4.0).
+
+You are free to share and adapt the material for any purpose, including
+commercially, provided you give appropriate credit, link to the license, and
+indicate if changes were made.
+
+Full legal code: https://creativecommons.org/licenses/by/4.0/legalcode
+Summary:         https://creativecommons.org/licenses/by/4.0/
+
+Suggested attribution: "RIO-48 dataset (Fikru, Nellore Madhu, Lopez and Harris,
+ITNG 2027), CC BY 4.0."
+
+Not covered by this license:
+- The IAPS pictures, which are not included in this repository and remain the
+  property of the Center for the Study of Emotion and Attention, University of
+  Florida, under the IAPS user agreement.
+- The paper PDF and poster PDF in assets/, whose copyright is held by the
+  authors and, for the paper, the proceedings publisher.
+- Code, which is covered by LICENSE-CODE (MIT).

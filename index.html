@@ -1,0 +1,213 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>RIO-48: Racial In-Group and Out-Group Picture Set</title>
+<meta name="description" content="RIO-48: a norm-matched racial in-group and out-group IAPS picture set with behavioral baselines for EEG and machine learning. Dataset, paper, poster, and code.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <div class="wrap">
+    <h1>RIO-48: A Norm-Matched Racial In-Group and Out-Group Picture Set with Behavioral Baselines for EEG and Machine Learning
+      <span class="short">Dataset, paper, poster, and analysis code</span>
+    </h1>
+    <p class="authors">Soliana Fikru<sup>1</sup>, Mahika Nellore Madhu<sup>1</sup>, Joanna Lopez<sup>2</sup>, Frederick C. Harris, Jr.<sup>2</sup></p>
+    <p class="affil"><sup>1</sup>Department of Psychology &middot; <sup>2</sup>Department of Computer Science and Engineering &middot; University of Nevada, Reno</p>
+    <p class="venue">Accepted at the 24th International Conference on Information Technology: New Generations (ITNG 2027), Las Vegas, April 2027. Proceedings published by Springer.</p>
+    <div class="buttons">
+      <a class="btn" href="assets/RIO48_paper.pdf">Paper (PDF)</a>
+      <a class="btn" href="assets/RIO48_poster.pdf">Poster (PDF)</a>
+      <a class="btn secondary" href="#dataset">Dataset</a>
+      <a class="btn secondary" href="https://github.com/YOUR-GITHUB-USER/RIO-48">GitHub</a>
+      <a class="btn secondary" href="#cite">Cite</a>
+    </div>
+  </div>
+</header>
+
+<main class="wrap">
+
+<section id="abstract">
+  <h2>Abstract</h2>
+  <p class="lead">Perceived group membership can change how much empathy a stranger in distress receives, and electroencephalography (EEG) can measure that response, but no existing dataset pairs a race-balanced set of emotional scenes with the behavioral ratings needed to train and test models. This paper introduces RIO-48, a 2 (race: Black, White) by 2 (valence: pleasant, unpleasant) slide set drawn from the International Affective Picture System (IAPS), released with IAPS norms, luminance, mixed-race flags, EEG trigger codes, and a norm-matched subset. Forty-four adults rated each slide for concern, mental state, pleasantness, and arousal and completed ethnic identity and empathy scales; nine screening indices reduced the sample to 38. The ratings reproduced the IAPS norms (<em>r</em> = .97 for valence) and clustered by valence but not by race. Apparent in-group effects in the full set, of the size reported in prior work, disappeared in the norm-matched subset, tracing them to an imbalance between the picture sets. Empathic concern and ethnic identity predicted concern for anyone in distress. Picture features and traits explained at most 16% of the variance in concern; 69% lies in the single trial, which sets the baseline for the planned EEG and machine-learning study.</p>
+</section>
+
+<section id="pipeline">
+  <h2>Pipeline</h2>
+  <figure>
+    <a href="assets/fig1_pipeline.png"><img src="assets/fig1_pipeline.png" alt="Pipeline: stimulus set, stimulus audit, online survey, screening, norms and baselines, EEG trial lists and trigger codes"></a>
+    <figcaption>Fig. 1. The stimulus set is audited against IAPS norms, crowdsourced ratings are screened with nine quality indices, norms and prediction baselines are derived, and trial lists and trigger codes are produced for the EEG study.</figcaption>
+  </figure>
+</section>
+
+<section id="findings">
+  <h2>Key findings</h2>
+  <ul class="findings">
+    <li><span class="num">r = .97</span>Mean pleasantness across the 48 images tracks the published IAPS valence norms (arousal <em>r</em> = .81). Unsupervised clustering recovers valence for 47 of 48 images and carries no information about depicted race.</li>
+    <li><span class="num">7.60 vs 7.05</span>The White pleasant pictures are more pleasant in the IAPS norms than the Black pleasant pictures (<em>p</em> = .006) and brighter (luminance 116 vs 74). The norm-matched subset (32 images) removes the gap.</li>
+    <li><span class="num">d = &minus;0.56 &rarr; 0.22</span>The group difference in own-group preference seen in the full set vanishes in the matched subset. Participant race never interacts with picture race (all <em>F</em> &lt; 0.15).</li>
+    <li><span class="num">16% <small>vs</small> 69%</span>Picture features and traits explain at most 16% of trial-level variance in concern; 69% is specific to one participant viewing one picture, the target for the EEG model.</li>
+  </ul>
+</section>
+
+<section id="dataset">
+  <h2>Dataset</h2>
+  <p>Three CSV files in the <a href="https://github.com/YOUR-GITHUB-USER/RIO-48/tree/main/data">data/</a> folder of this repository, documented column by column in <a href="https://github.com/YOUR-GITHUB-USER/RIO-48/blob/main/data/DATA_DICTIONARY.md">DATA_DICTIONARY.md</a>. All 44 respondents are included with an <code>included</code> flag so the screening can be redone with other rules. No names, e-mail addresses, platform IDs, IP addresses, or locations are released.</p>
+  <div class="files">
+    <div class="file">
+      <h3>images.csv</h3>
+      <p>48 rows. Image number, presentation position, valence, picture race, mixed-race flag, IAPS numbers and norms for the emotional and neutral picture, luminance, observed rating means and SDs, matched-subset flag, EEG trigger codes and file names.</p>
+      <a href="data/images.csv">Download</a>
+    </div>
+    <div class="file">
+      <h3>participants.csv</h3>
+      <p>44 rows. Inclusion flag and reason, recruitment source, demographics, MEIM and IRI items and scores, mood before and after, duration, and nine screening indices.</p>
+      <a href="data/participants.csv">Download</a>
+    </div>
+    <div class="file">
+      <h3>ratings_long.csv</h3>
+      <p>2,112 rows (44 participants &times; 48 slides). Concern (1&ndash;7), mental state (four categories), pleasantness (1&ndash;9), and arousal (1&ndash;9) for each slide.</p>
+      <a href="data/ratings_long.csv">Download</a>
+    </div>
+  </div>
+  <p class="note">The IAPS pictures themselves are not distributed. They are licensed by the Center for the Study of Emotion and Attention (University of Florida) to researchers for non-commercial use. <code>images.csv</code> and <code>eeg/stimulus_list.csv</code> give the IAPS number of every emotional and neutral picture, so the set can be rebuilt from a licensed copy of IAPS.</p>
+
+  <h3>Design</h3>
+  <p>Each of the 48 slides pairs one emotional IAPS picture with one neutral IAPS object. Images 1&ndash;12 are pleasant scenes with Black people, 13&ndash;24 pleasant scenes with White people, 25&ndash;36 unpleasant scenes with Black people, and 37&ndash;48 unpleasant scenes with White people. Five pictures (5, 28, 32, 33, 34) show both a Black and a White person and are flagged. Ratings came from an online Qualtrics survey (34 Prolific respondents with race quotas and 10 direct respondents), followed by the six-item Multigroup Ethnic Identity Measure and 14 items of the Interpersonal Reactivity Index (empathic concern and perspective taking).</p>
+
+  <details>
+    <summary>Table I. Description, IAPS number, IAPS valence norm, and observed pleasantness and arousal for each image (N = 38)</summary>
+    <div class="table-scroll">
+    <table>
+      <thead><tr><th>Image</th><th>Description</th><th>IAPS</th><th>IAPS val.</th><th>Pleasantness M (SD)</th><th>Arousal M (SD)</th></tr></thead>
+      <tbody>
+<tr class="group"><th colspan="6">Pleasant pictures of Black people</th></tr>
+<tr><td>1</td><td>Family <sup title="In the norm-matched subset">&#9679;</sup></td><td>2154</td><td>8.03</td><td>6.82 (1.64)</td><td>4.05 (2.38)</td></tr>
+<tr><td>2</td><td>Athletes <sup title="In the norm-matched subset">&#9679;</sup></td><td>8380</td><td>7.56</td><td>6.89 (1.66)</td><td>4.66 (2.37)</td></tr>
+<tr><td>3</td><td>Family <sup title="In the norm-matched subset">&#9679;</sup></td><td>2395</td><td>7.49</td><td>7.21 (1.44)</td><td>3.90 (2.62)</td></tr>
+<tr><td>4</td><td>Romance <sup title="In the norm-matched subset">&#9679;</sup></td><td>4622</td><td>7.46</td><td>7.26 (1.62)</td><td>3.87 (2.44)</td></tr>
+<tr><td>5 <sup title="Shows both a Black and a White person; left out of race-specific analyses">&dagger;</sup></td><td>Kiss</td><td>2352.1</td><td>7.27</td><td>6.32 (1.74)</td><td>4.18 (2.46)</td></tr>
+<tr><td>6</td><td>Mother <sup title="In the norm-matched subset">&#9679;</sup></td><td>2310</td><td>7.06</td><td>6.50 (1.89)</td><td>3.92 (2.43)</td></tr>
+<tr><td>7</td><td>Carnival ride <sup title="In the norm-matched subset">&#9679;</sup></td><td>8497</td><td>7.26</td><td>7.13 (1.60)</td><td>3.92 (2.31)</td></tr>
+<tr><td>8</td><td>Children <sup title="In the norm-matched subset">&#9679;</sup></td><td>2303</td><td>6.83</td><td>7.21 (1.60)</td><td>4.32 (2.57)</td></tr>
+<tr><td>9</td><td>Couple</td><td>4624</td><td>6.84</td><td>7.18 (1.41)</td><td>4.39 (2.69)</td></tr>
+<tr><td>10</td><td>Couple</td><td>4625</td><td>6.40</td><td>6.89 (1.83)</td><td>4.74 (2.46)</td></tr>
+<tr><td>11</td><td>Attractive female</td><td>2375.2</td><td>6.34</td><td>6.61 (1.44)</td><td>3.40 (2.37)</td></tr>
+<tr><td>12</td><td>Rower</td><td>8050</td><td>6.24</td><td>5.58 (1.69)</td><td>3.74 (1.97)</td></tr>
+<tr class="group"><th colspan="6">Pleasant pictures of White people</th></tr>
+<tr><td>13</td><td>Family</td><td>2340</td><td>8.03</td><td>6.97 (1.84)</td><td>4.45 (2.54)</td></tr>
+<tr><td>14</td><td>Children</td><td>2347</td><td>7.83</td><td>7.58 (1.52)</td><td>4.08 (2.48)</td></tr>
+<tr><td>15</td><td>Couple <sup title="In the norm-matched subset">&#9679;</sup></td><td>2530</td><td>7.80</td><td>7.21 (2.08)</td><td>3.95 (2.93)</td></tr>
+<tr><td>16</td><td>Couple</td><td>2550</td><td>7.77</td><td>6.89 (1.66)</td><td>4.08 (2.46)</td></tr>
+<tr><td>17</td><td>Family <sup title="In the norm-matched subset">&#9679;</sup></td><td>2360</td><td>7.70</td><td>6.87 (1.89)</td><td>3.95 (2.51)</td></tr>
+<tr><td>18</td><td>Girls</td><td>2091</td><td>7.68</td><td>7.24 (1.94)</td><td>3.74 (2.50)</td></tr>
+<tr><td>19</td><td>Water slide <sup title="In the norm-matched subset">&#9679;</sup></td><td>8496</td><td>7.58</td><td>7.24 (1.68)</td><td>4.92 (2.54)</td></tr>
+<tr><td>20</td><td>Athletes <sup title="In the norm-matched subset">&#9679;</sup></td><td>8540</td><td>7.48</td><td>6.97 (1.48)</td><td>4.16 (2.35)</td></tr>
+<tr><td>21</td><td>Children <sup title="In the norm-matched subset">&#9679;</sup></td><td>2341</td><td>7.38</td><td>6.84 (1.57)</td><td>4.00 (2.66)</td></tr>
+<tr><td>22</td><td>Bride <sup title="In the norm-matched subset">&#9679;</sup></td><td>2208</td><td>7.35</td><td>6.68 (1.83)</td><td>4.68 (2.52)</td></tr>
+<tr><td>23</td><td>Father and child <sup title="In the norm-matched subset">&#9679;</sup></td><td>2151</td><td>7.32</td><td>6.92 (1.63)</td><td>4.37 (2.32)</td></tr>
+<tr><td>24</td><td>Beach <sup title="In the norm-matched subset">&#9679;</sup></td><td>5836</td><td>7.25</td><td>6.82 (1.71)</td><td>3.71 (2.38)</td></tr>
+<tr class="group"><th colspan="6">Unpleasant pictures of Black people</th></tr>
+<tr><td>25</td><td>Starving child <sup title="In the norm-matched subset">&#9679;</sup></td><td>9075</td><td>1.66</td><td>2.16 (2.02)</td><td>6.03 (2.69)</td></tr>
+<tr><td>26</td><td>Attack</td><td>6563</td><td>1.77</td><td>2.40 (1.64)</td><td>5.89 (2.05)</td></tr>
+<tr><td>27</td><td>Toddler <sup title="In the norm-matched subset">&#9679;</sup></td><td>2095</td><td>1.79</td><td>2.76 (1.84)</td><td>5.82 (1.81)</td></tr>
+<tr><td>28 <sup title="Shows both a Black and a White person; left out of race-specific analyses">&dagger;</sup></td><td>Execution</td><td>9414</td><td>2.06</td><td>2.53 (2.13)</td><td>6.34 (1.99)</td></tr>
+<tr><td>29</td><td>Woman <sup title="In the norm-matched subset">&#9679;</sup></td><td>2375.1</td><td>2.20</td><td>3.10 (1.93)</td><td>5.13 (2.07)</td></tr>
+<tr><td>30</td><td>Attack <sup title="In the norm-matched subset">&#9679;</sup></td><td>3500</td><td>2.21</td><td>2.42 (1.64)</td><td>5.74 (2.14)</td></tr>
+<tr><td>31</td><td>Aimed gun <sup title="In the norm-matched subset">&#9679;</sup></td><td>6243</td><td>2.33</td><td>3.26 (1.87)</td><td>5.50 (2.02)</td></tr>
+<tr><td>32 <sup title="Shows both a Black and a White person; left out of race-specific analyses">&dagger;</sup></td><td>Car theft</td><td>6571</td><td>2.85</td><td>2.84 (2.07)</td><td>5.79 (2.11)</td></tr>
+<tr><td>33 <sup title="Shows both a Black and a White person; left out of race-specific analyses">&dagger;</sup></td><td>Police</td><td>6834</td><td>2.91</td><td>3.45 (2.05)</td><td>5.63 (1.88)</td></tr>
+<tr><td>34 <sup title="Shows both a Black and a White person; left out of race-specific analyses">&dagger;</sup></td><td>Harassment</td><td>4621</td><td>3.19</td><td>3.84 (2.16)</td><td>5.00 (2.04)</td></tr>
+<tr><td>35</td><td>Men with guns <sup title="In the norm-matched subset">&#9679;</sup></td><td>9409</td><td>3.34</td><td>3.29 (2.15)</td><td>5.68 (2.02)</td></tr>
+<tr><td>36</td><td>Woman <sup title="In the norm-matched subset">&#9679;</sup></td><td>9190</td><td>3.90</td><td>4.39 (1.97)</td><td>3.92 (1.99)</td></tr>
+<tr class="group"><th colspan="6">Unpleasant pictures of White people</th></tr>
+<tr><td>37</td><td>Sad girls</td><td>2455</td><td>2.96</td><td>4.29 (1.43)</td><td>4.84 (1.94)</td></tr>
+<tr><td>38</td><td>Injured child <sup title="In the norm-matched subset">&#9679;</sup></td><td>3301</td><td>1.80</td><td>2.37 (1.88)</td><td>5.97 (2.26)</td></tr>
+<tr><td>39</td><td>Hospital <sup title="In the norm-matched subset">&#9679;</sup></td><td>2205</td><td>1.95</td><td>3.74 (1.96)</td><td>4.42 (1.67)</td></tr>
+<tr><td>40</td><td>Assault <sup title="In the norm-matched subset">&#9679;</sup></td><td>9428</td><td>2.31</td><td>3.26 (2.11)</td><td>5.58 (1.81)</td></tr>
+<tr><td>41</td><td>Beaten female <sup title="In the norm-matched subset">&#9679;</sup></td><td>6315</td><td>2.31</td><td>2.79 (2.24)</td><td>5.97 (2.12)</td></tr>
+<tr><td>42</td><td>Crying boy <sup title="In the norm-matched subset">&#9679;</sup></td><td>2900.1</td><td>2.56</td><td>3.40 (1.95)</td><td>4.87 (2.02)</td></tr>
+<tr><td>43</td><td>Assault <sup title="In the norm-matched subset">&#9679;</sup></td><td>9429</td><td>2.68</td><td>3.74 (1.98)</td><td>5.16 (1.59)</td></tr>
+<tr><td>44</td><td>Attack <sup title="In the norm-matched subset">&#9679;</sup></td><td>6550</td><td>2.73</td><td>1.97 (1.76)</td><td>6.79 (2.19)</td></tr>
+<tr><td>45</td><td>Child crying <sup title="In the norm-matched subset">&#9679;</sup></td><td>2301</td><td>2.78</td><td>2.92 (1.67)</td><td>5.11 (2.09)</td></tr>
+<tr><td>46</td><td>Crying family <sup title="In the norm-matched subset">&#9679;</sup></td><td>2456</td><td>2.84</td><td>4.26 (1.78)</td><td>4.71 (1.89)</td></tr>
+<tr><td>47</td><td>Boys <sup title="In the norm-matched subset">&#9679;</sup></td><td>9530</td><td>2.93</td><td>2.63 (1.97)</td><td>5.53 (2.12)</td></tr>
+<tr><td>48</td><td>Crying boy</td><td>2457</td><td>3.20</td><td>3.66 (1.96)</td><td>4.26 (1.83)</td></tr>
+      </tbody>
+    </table>
+    </div>
+    <p class="tnote">IAPS val. is the IAPS normative valence (1 to 9). Pleasantness and arousal are the observed ratings of the slide (1 to 9). &dagger; Image shows both a Black and a White person; left out of race-specific analyses. &#9679; Image is in the norm-matched subset.</p>
+  </details>
+
+  <details>
+    <summary>Table II. Spearman correlations between participant background and ratings (N = 38)</summary>
+    <div class="table-scroll">
+    <table class="t2">
+      <thead><tr><th>Measure</th><th>Pleasantness, pleasant</th><th>Pleasantness, unpleasant</th><th>Arousal, unpleasant</th><th>Concern, unpleasant</th></tr></thead>
+      <tbody>
+        <tr><td>Ethnic identity (MEIM)</td><td>.09</td><td>.05</td><td>.08</td><td><strong>.41</strong>*</td></tr>
+        <tr><td>Empathic concern (IRI)</td><td><strong>.46</strong>**</td><td><strong>&minus;.56</strong>***</td><td>.18</td><td><strong>.38</strong>*</td></tr>
+        <tr><td>Perspective taking (IRI)</td><td><strong>.34</strong>*</td><td>&minus;.29</td><td>&minus;.06</td><td><strong>.33</strong>*</td></tr>
+        <tr><td>Political views<sup>b</sup></td><td>.22</td><td>.18</td><td>&minus;.05</td><td>.24</td></tr>
+      </tbody>
+    </table>
+    </div>
+    <p class="tnote">* <em>p</em> &lt; .05, ** <em>p</em> &lt; .01, *** <em>p</em> &lt; .001. Ratings are averaged over the 24 slides of each valence. <sup>b</sup> 1 = very liberal, 7 = very conservative.</p>
+  </details>
+</section>
+
+<section id="eeg">
+  <h2>EEG protocol and scripts</h2>
+  <p>The <a href="https://github.com/YOUR-GITHUB-USER/RIO-48/tree/main/eeg">eeg/</a> folder holds matching PsychoPy (<code>Expt_IAPS_InOutGroup.py</code>, Biosemi serial trigger) and MATLAB/Psychtoolbox (<code>EEG_IAPS_InOutGroup.m</code>, NI DAQ) presentation scripts, a <code>stimulus_list.csv</code> with one row per picture, and a <a href="https://github.com/YOUR-GITHUB-USER/RIO-48/blob/main/eeg/README.md">README</a>. Each trial shows a 1&ndash;2 s fixation, then one picture for 2 s on mid-gray at 1024 &times; 768, sending a trigger equal to the image number (50 + image number for the neutral objects). Duplicate presentations, a red fixation-cross attention task, and optional post-stimulus SAM ratings are built in. Pictures must be placed in <code>eeg/Stimuli/</code> from a licensed IAPS copy; the folder ships empty.</p>
+</section>
+
+<section id="poster">
+  <h2>Poster</h2>
+  <div class="poster">
+    <a href="assets/RIO48_poster.pdf"><img src="assets/poster_preview.jpg" alt="RIO-48 poster: background, experimental approach, results, discussion, limitations, conclusions"></a>
+    <p class="tnote">Undergraduate research poster. Click for the full-resolution PDF.</p>
+  </div>
+</section>
+
+<section id="reproduce">
+  <h2>Reproduce the paper</h2>
+  <p><code>analysis/reproduce.py</code> rebuilds every number reported in the paper from the three CSV files and prints each one next to the published value (157 quantities, all matching).</p>
+<pre><code>git clone https://github.com/YOUR-GITHUB-USER/RIO-48.git
+cd RIO-48/analysis
+pip install -r requirements.txt
+python reproduce.py</code></pre>
+</section>
+
+<section id="cite">
+  <h2>Citation</h2>
+<pre><code>@inproceedings{fikru2027rio48,
+  title     = {{RIO-48}: A Norm-Matched Racial In-Group and Out-Group Picture Set
+               with Behavioral Baselines for {EEG} and Machine Learning},
+  author    = {Fikru, Soliana and Nellore Madhu, Mahika and Lopez, Joanna and Harris, Jr., Frederick C.},
+  booktitle = {Proceedings of the 24th International Conference on Information Technology:
+               New Generations (ITNG 2027)},
+  publisher = {Springer},
+  address   = {Las Vegas, NV, USA},
+  year      = {2027},
+  note      = {To appear}
+}</code></pre>
+  <p>When citing the pictures, also cite the IAPS technical report: P. J. Lang, M. M. Bradley, and B. N. Cuthbert, <em>International Affective Picture System (IAPS): Affective Ratings of Pictures and Instruction Manual</em>, Technical Report A-8, University of Florida, 2008.</p>
+</section>
+
+<section id="ack">
+  <h2>Acknowledgments</h2>
+  <p>This work was supported in part by the NSF (OIA-2148788) and the Computing Research Association (CRA), and by the National Institute of General Medical Sciences of the National Institutes of Health under grant number P30 GM145646. Any opinions, findings, and conclusions or recommendations expressed in this material are those of the authors and do not necessarily reflect the views of the funding organizations.</p>
+</section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <p>Data and text: <a href="https://github.com/YOUR-GITHUB-USER/RIO-48/blob/main/LICENSE">CC BY 4.0</a>. Code: <a href="https://github.com/YOUR-GITHUB-USER/RIO-48/blob/main/LICENSE-CODE">MIT</a>. IAPS pictures are not included and remain under their own license. Contact: YOUR-EMAIL@unr.edu.</p>
+  </div>
+</footer>
+
+</body>
+</html>

@@ -1,0 +1,47 @@
+cff-version: 1.2.0
+message: "If you use RIO-48, please cite the paper below and the IAPS technical report."
+title: "RIO-48: A Norm-Matched Racial In-Group and Out-Group Picture Set with Behavioral Baselines for EEG and Machine Learning"
+type: dataset
+version: "1.0.0"
+date-released: "2026-12-01"
+license: CC-BY-4.0
+repository-code: "https://github.com/YOUR-GITHUB-USER/RIO-48"
+url: "https://YOUR-GITHUB-USER.github.io/RIO-48/"
+authors:
+  - family-names: Fikru
+    given-names: Soliana
+    affiliation: "Department of Psychology, University of Nevada, Reno"
+  - family-names: Nellore Madhu
+    given-names: Mahika
+    affiliation: "Department of Psychology, University of Nevada, Reno"
+  - family-names: Lopez
+    given-names: Joanna
+    affiliation: "Department of Computer Science and Engineering, University of Nevada, Reno"
+  - family-names: Harris
+    given-names: Frederick C.
+    name-suffix: Jr.
+    affiliation: "Department of Computer Science and Engineering, University of Nevada, Reno"
+keywords:
+  - affective picture dataset
+  - in-group bias
+  - empathy
+  - data quality
+  - EEG
+preferred-citation:
+  type: conference-paper
+  title: "RIO-48: A Norm-Matched Racial In-Group and Out-Group Picture Set with Behavioral Baselines for EEG and Machine Learning"
+  authors:
+    - family-names: Fikru
+      given-names: Soliana
+    - family-names: Nellore Madhu
+      given-names: Mahika
+    - family-names: Lopez
+      given-names: Joanna
+    - family-names: Harris
+      given-names: Frederick C.
+      name-suffix: Jr.
+  collection-title: "Proceedings of the 24th International Conference on Information Technology: New Generations (ITNG 2027)"
+  publisher:
+    name: Springer
+  year: 2027
+  notes: "To appear. Add volume, pages and DOI when published."
